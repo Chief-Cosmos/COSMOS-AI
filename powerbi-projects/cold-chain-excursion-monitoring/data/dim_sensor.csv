@@ -1,0 +1,9 @@
+SensorID,SensorModel,CalibrationDueDate,IsActive
+S-01,LogPro X1,2026-06-30,Yes
+S-02,LogPro X1,2026-05-15,Yes
+S-03,LogPro X2,2026-02-01,Yes
+S-04,LogPro X2,2026-07-20,Yes
+S-05,LogMini 4,2026-04-10,Yes
+S-06,LogMini 4,2026-08-31,Yes
+S-07,LogPro X2,2026-03-15,Yes
+S-08,LogPro X1,2026-06-01,Yes

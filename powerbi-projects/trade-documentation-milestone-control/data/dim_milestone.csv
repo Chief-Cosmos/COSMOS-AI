@@ -1,0 +1,8 @@
+MilestoneID,MilestoneName,Sequence,TargetOffsetDays,OwnerTeam
+M1,File opened,1,0,Operations
+M2,Pre-arrival documents received,2,4,Documentation
+M3,Documentation review complete,3,7,Compliance
+M4,Duty and tax assessment,4,10,Finance
+M5,Customs entry lodged,5,13,Brokerage
+M6,Terminal release,6,17,Operations
+M7,Container delivered,7,20,Operations

@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local secrets / environment
+.env
+.env.*
+*.pem
+*.key
+
+# Never commit Power BI binaries or local exports with potentially real data
+*.pbix
+*.pbit
+*.xlsx
+*.xls
+*.csv~
+~$*

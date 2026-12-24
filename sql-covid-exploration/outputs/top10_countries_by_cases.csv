@@ -1,0 +1,11 @@
+country,continent,cases,deaths,cfr_pct,cases_per_100k
+United States of America,America,2634432,127410,4.84,800.6
+Brazil,America,1402041,59594,4.25,664.3
+Russia,Europe,647849,9320,1.44,444.1
+India,Asia,585493,17400,2.97,42.8
+United Kingdom,Europe,312654,43730,13.99,469.1
+Peru,America,285213,9677,3.39,877.3
+Chile,America,279393,5688,2.04,1474.2
+Spain,Europe,249271,28355,11.38,531.1
+Italy,Europe,240578,34767,14.45,398.6
+Iran,Asia,227662,10817,4.75,274.6

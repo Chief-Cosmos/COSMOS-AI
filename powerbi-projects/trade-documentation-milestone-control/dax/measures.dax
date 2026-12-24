@@ -1,0 +1,91 @@
+// Trade documentation milestone control — DAX measures
+// Synthetic data. Snapshot date 30 Jun 2026.
+// DaysVariance: completed events = ActualDate - PlannedDate; open events = Snapshot - PlannedDate.
+
+Total Events =
+COUNTROWS(FactMilestoneEvent)
+
+Completed Events =
+CALCULATE(COUNTROWS(FactMilestoneEvent), FactMilestoneEvent[IsCompleted] = 1)
+
+Open Events =
+CALCULATE(COUNTROWS(FactMilestoneEvent), FactMilestoneEvent[IsCompleted] = 0)
+
+Completion % =
+DIVIDE([Completed Events], [Total Events])
+
+On-Time Events =
+CALCULATE(COUNTROWS(FactMilestoneEvent), FactMilestoneEvent[IsOnTime] = 1)
+
+On-Time Completion % =
+DIVIDE([On-Time Events], [Completed Events])
+
+Late Completed Events =
+CALCULATE(COUNTROWS(FactMilestoneEvent), FactMilestoneEvent[IsLateCompleted] = 1)
+
+Late Share of Completed % =
+DIVIDE([Late Completed Events], [Completed Events])
+
+Avg Days Late =
+CALCULATE(AVERAGE(FactMilestoneEvent[DaysVariance]), FactMilestoneEvent[IsLateCompleted] = 1)
+
+Max Days Late =
+CALCULATE(MAX(FactMilestoneEvent[DaysVariance]), FactMilestoneEvent[IsLateCompleted] = 1)
+
+Avg Variance Days (Completed) =
+CALCULATE(AVERAGE(FactMilestoneEvent[DaysVariance]), FactMilestoneEvent[IsCompleted] = 1)
+
+Open Past Due =
+CALCULATE(COUNTROWS(FactMilestoneEvent), FactMilestoneEvent[IsPastDueOpen] = 1)
+
+Open Past Due % of Open =
+DIVIDE([Open Past Due], [Open Events])
+
+Open Not Yet Due =
+CALCULATE(COUNTROWS(FactMilestoneEvent), FactMilestoneEvent[IsNotYetDue] = 1)
+
+Files Tracked =
+DISTINCTCOUNT(FactMilestoneEvent[FileID])
+
+Milestones in Workflow =
+COUNTROWS(DimMilestone)
+
+// Cycle time: file opened (sequence 1) to container delivered (sequence 7),
+// averaged over files where all milestones are completed.
+Avg Cycle Time (days) =
+VAR CompletedFiles =
+    FILTER(
+        VALUES(DimFile[FileID]),
+        CALCULATE([Completed Events]) = [Milestones in Workflow]
+    )
+RETURN
+AVERAGEX(
+    CompletedFiles,
+    VAR OpenedDate =
+        CALCULATE(
+            MIN(FactMilestoneEvent[ActualDateClean]),
+            DimMilestone[Sequence] = 1,
+            FactMilestoneEvent[IsCompleted] = 1
+        )
+    VAR DeliveredDate =
+        CALCULATE(
+            MIN(FactMilestoneEvent[ActualDateClean]),
+            DimMilestone[Sequence] = 7,
+            FactMilestoneEvent[IsCompleted] = 1
+        )
+    RETURN DATEDIFF(OpenedDate, DeliveredDate, DAY)
+)
+
+// DimDate is related to FactMilestoneEvent on PlannedDateKey (active).
+// Use USERELATIONSHIP to count completions by CompletedDateKey instead of planned date.
+Completed Events by Completion Date =
+CALCULATE(
+    COUNTROWS(FactMilestoneEvent),
+    USERELATIONSHIP(FactMilestoneEvent[CompletedDateKey], DimDate[DateKey]),
+    FactMilestoneEvent[IsCompleted] = 1
+)
+
+// Chart usage:
+//  - On-Time Completion % by DimMilestone[MilestoneName] (sorted by DimMilestone[Sequence])
+//  - Avg Cycle Time (days) by DimFile[OpenedDate] month
+//  - Open Past Due by DimMilestone[MilestoneName] / DimFile[Team]

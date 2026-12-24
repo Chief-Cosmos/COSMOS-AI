@@ -1,0 +1,2 @@
+clean_rows,valid_rows,invalid_rows,blank_street,blank_city,valid_state_codes,distinct_states,valid_postal_codes
+5000,5000,0,0,0,5000,62,5000

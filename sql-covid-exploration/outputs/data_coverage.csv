@@ -1,0 +1,2 @@
+rows,countries_and_territories,first_date,last_date,distinct_dates,rows_without_population,rows_with_negative_cases,rows_with_negative_deaths,total_cases,total_deaths
+26982,210,2019-12-31,2020-07-01,184,64,15,2,10446353,511037

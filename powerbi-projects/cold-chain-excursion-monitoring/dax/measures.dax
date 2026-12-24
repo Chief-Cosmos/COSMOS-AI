@@ -1,0 +1,45 @@
+// Cold-chain excursion monitoring — DAX measures
+// Mirrors the KPI definitions in powerbi-projects/scripts/build_cold_chain.py.
+// Assumes the star schema in diagrams/star_schema.png.
+
+Valid Readings =
+CALCULATE(
+    COUNTROWS(Fact_SensorReading),
+    Fact_SensorReading[ReadingQualityFlag] = "Valid"
+)
+
+Invalid Readings =
+CALCULATE(
+    COUNTROWS(Fact_SensorReading),
+    Fact_SensorReading[ReadingQualityFlag] <> "Valid"
+)
+
+Invalid Reading Rate % =
+DIVIDE([Invalid Readings], COUNTROWS(Fact_SensorReading))
+
+Excursion Readings =
+CALCULATE(
+    COUNTROWS(Fact_SensorReading),
+    Fact_SensorReading[IsExcursion] = TRUE()
+)
+
+Excursion Rate % =
+DIVIDE([Excursion Readings], [Valid Readings])
+
+Shipments Monitored =
+DISTINCTCOUNT(Fact_SensorReading[ShipmentID])
+
+Shipments With Excursion =
+CALCULATE(
+    DISTINCTCOUNT(Fact_SensorReading[ShipmentID]),
+    Fact_SensorReading[IsExcursion] = TRUE()
+)
+
+Shipment Excursion Rate % =
+DIVIDE([Shipments With Excursion], [Shipments Monitored])
+
+Excursion-Free Shipment Rate % =
+1 - [Shipment Excursion Rate %]
+
+// A reading is an excursion only when its quality flag is Valid, so charts that
+// slice by LaneName / SensorID should use [Excursion Rate %] (denominator = valid readings).

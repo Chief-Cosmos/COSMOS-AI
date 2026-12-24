@@ -1,0 +1,461 @@
+EventID,FileID,MilestoneName,PlannedDate,ActualDate,RawStatus
+EVT-00067,IMP-2026-010,Duty and tax assessment,2026-02-28,2026-03-03,Completed
+EVT-00387,IMP-2026-056,Pre-arrival documents received,2026-06-14,2026-06-13,Completed
+EVT-00032,IMP-2026-005,Duty and tax assessment,2026-02-12,2026-02-10,Completed
+EVT-00174,IMP-2026-025,Terminal release,2026-05-01,2026-04-30,Completed
+EVT-00390,IMP-2026-056,Customs entry lodged,2026-06-23,2026-06-25,Completed
+EVT-00284,IMP-2026-041,DUTY AND TAX ASSESSMENT,2026-05-22,2026-05-24,Completed
+EVT-00240,IMP-2026-035,Pre-arrival documents received,2026-05-08,2026-05-10,Completed
+EVT-00102,IMP-2026-015,Duty and tax assessment,2026-03-28,2026-03-25,Done
+EVT-00207,IMP-2026-030,Duty and tax assessment,2026-05-08,2026-05-11,completed
+EVT-00321,IMP-2026-046,Terminal release,2026-06-09,2026-06-09,Completed
+EVT-00437,IMP-2026-063,Documentation review complete,2026-06-27,2026-06-30,Completed
+EVT-00041,IMP-2026-006,Terminal release,2026-02-25,2026-02-23,Completed
+EVT-00369,IMP-2026-053,Customs entry lodged,2026-06-17,2026-06-15,Completed
+EVT-00444,IMP-2026-064,Documentation review complete,2026-06-27,2026-06-24,completed
+EVT-00432,IMP-2026-062,Customs entry lodged,2026-07-01,,Open
+EVT-00112,IMP-2026-016,Container delivered,2026-04-08,2026-04-20,Completed
+EVT-00312,IMP-2026-045,Duty and tax assessment,2026-05-31,2026-05-29,Completed
+EVT-00283,IMP-2026-041,Documentation review complete,2026-05-19,2026-05-17,Completed
+EVT-00059,IMP-2026-009,Documentation review complete,2026-02-24,2026-02-23,Completed
+EVT-00170,IMP-2026-025,Pre-arrival documents received,2026-04-18,2026-04-22,Completed
+EVT-00348,IMP-2026-050,Customs entry lodged,2026-06-08,2026-06-08,Completed
+EVT-00351,IMP-2026-051,File opened,2026-06-02,2026-06-03,Completed
+EVT-00385,IMP-2026-055,Container delivered,2026-06-30,2026-06-29,Completed
+EVT-00375,IMP-2026-054,Duty and tax assessment,2026-06-14,2026-06-15,Completed
+EVT-00014,IMP-2026-002,Container delivered,2026-02-07,2026-02-04,Completed
+EVT-00128,IMP-2026-019,Pre-arrival documents received,2026-03-31,2026-04-02,Completed
+EVT-00335,IMP-2026-048,Terminal release,2026-06-10,2026-06-10,Completed
+EVT-90004,IMP-2026-998,Terminal release,2026-06-06,,In Progress
+EVT-00148,IMP-2026-022,File opened,2026-04-02,2026-04-02,Done
+EVT-00266,IMP-2026-038,Container delivered,2026-05-30,2026-05-29,Completed
+EVT-00164,IMP-2026-024,Documentation review complete,2026-04-20,2026-04-18,Completed
+EVT-00281,IMP-2026-041,File opened,2026-05-12,2026-05-10,Completed
+EVT-00361,IMP-2026-052,Duty and tax assessment,13/06/2026,2026-06-15,Completed
+EVT-00043,IMP-2026-007,FILE OPENED,2026-02-08,2026-02-06,Completed
+EVT-00238,IMP-2026-034,Container delivered,2026-05-23,2026-05-25,Completed
+EVT-00004,IMP-2026-001,Duty and tax assessment,2026-01-25,2026-01-26,Completed
+EVT-00209,IMP-2026-030,terminal release,2026-05-15,2026-05-16,Done
+EVT-00203,IMP-2026-029,Container delivered,2026-05-16,2026-05-15,Done
+EVT-00023,IMP-2026-004,Pre-arrival documents received,2026-02-02,2026-01-30,Completed
+EVT-00350,IMP-2026-050,Container delivered,2026-06-15,2026-06-18,Completed
+EVT-00162,IMP-2026-024,File opened,2026-04-13,2026-04-09,Completed
+EVT-00029,IMP-2026-005,File opened,2026-02-02,2026-02-05,COMPLETE
+EVT-00367,IMP-2026-053,Documentation review complete,2026-06-11,2026-06-11,Completed
+EVT-00072,IMP-2026-011,Pre-arrival documents received,2026-02-27,2026-02-28,Completed
+EVT-00036,IMP-2026-006,File opened,2026-02-08,2026-02-07,COMPLETE
+EVT-00194,IMP-2026-028,Customs entry lodged,2026-05-07,2026-05-05,Completed
+EVT-00306,IMP-2026-044,Customs entry lodged,2026-06-01,2026-06-02,Completed
+EVT-00267,IMP-2026-039,File opened,2026-05-10,2026-05-10,Completed
+EVT-00123,IMP-2026-018,Duty and tax assessment,2026-04-03,2026-04-04,Completed
+EVT-00189,IMP-2026-027,Container delivered,2026-05-11,2026-05-12,Completed
+EVT-00380,IMP-2026-055,Pre-arrival documents received,2026-06-14,2026-06-16,Completed
+EVT-00229,IMP-2026-033,Customs entry lodged,2026-05-14,2026-05-12,Completed
+EVT-00377,IMP-2026-054,Terminal release,2026-06-21,2026-06-22,Completed
+EVT-00181,IMP-2026-026,Terminal release,2026-05-05,2026-05-06,Completed
+EVT-00333,IMP-2026-048,Duty and tax assessment,2026-06-03,2026-06-04,Completed
+EVT-00425,IMP-2026-061,Customs entry lodged,2026-06-30,N/A,Pending
+EVT-00320,IMP-2026-046,Customs entry lodged,2026-06-05,2026-06-07,Completed
+EVT-00265,IMP-2026-038,Terminal release,2026-05-27,2026-05-29,Completed
+EVT-00186,IMP-2026-027,Duty and tax assessment,2026-05-01,2026-04-29,Completed
+EVT-00382,IMP-2026-055,Duty and tax assessment,2026-06-20,2026-06-19,Completed
+EVT-00241,IMP-2026-035,Documentation review complete,2026-05-11,2026-05-10,Completed
+EVT-00356,IMP-2026-051,Terminal release,2026-06-19,2026-06-16,Completed
+EVT-00436,IMP-2026-063,Pre-arrival documents received,2026-06-24,2026-06-24,Completed
+EVT-00165,IMP-2026-024,Duty and tax assessment,2026-04-23,2026-04-25,Completed
+EVT-00347,IMP-2026-050,Duty and tax assessment,2026-06-05,2026-06-08,Completed
+EVT-00285,IMP-2026-041,Customs entry lodged,2026-05-25,2026-05-24,Completed
+EVT-00441,IMP-2026-063,Container delivered,2026-07-10,,Open
+EVT-00430,IMP-2026-062,Documentation review complete,2026-06-25,2026-06-22,Completed
+EVT-00219,IMP-2026-032,Pre-arrival documents received,2026-05-04,2026-05-02,Completed
+EVT-00027,IMP-2026-004,Terminal release,2026-02-15,2026-02-18,Completed
+EVT-00300,IMP-2026-043,Terminal release,2026-05-31,2026-06-02,Done
+EVT-00155,IMP-2026-023,File opened,2026-04-05,2026-04-04,Completed
+EVT-00353,IMP-2026-051,Documentation review complete,2026-06-09,2026-06-06,completed
+EVT-00287,IMP-2026-041,Container delivered,2026-06-01,2026-05-30,Completed
+EVT-00124,IMP-2026-018,Customs entry lodged,2026-04-06,2026-04-05,Completed
+EVT-00223,IMP-2026-032,Terminal release,2026-05-17,2026-05-20,Completed
+EVT-00311,IMP-2026-045,Documentation review complete,2026-05-28,2026-05-26,COMPLETE
+EVT-00397,IMP-2026-057,Customs entry lodged,2026-06-24,2026-06-24,Completed
+EVT-00087,IMP-2026-013,Documentation review complete,2026-03-11,2026-03-12,Completed
+EVT-00057,IMP-2026-009,File opened,2026-02-17,2026-02-16,Completed
+EVT-00418,IMP-2026-060,Customs entry lodged,2026-06-28,2026-06-27,Completed
+EVT-00262,IMP-2026-038,Documentation review complete,2026-05-17,2026-05-17,Completed
+EVT-00371,IMP-2026-053,Container delivered,24/06/2026,2026-06-20,COMPLETE
+EVT-00115,IMP-2026-017,Documentation review complete,2026-03-30,2026-04-12,Completed
+EVT-00446,IMP-2026-064,Customs entry lodged,2026-07-03,,Open
+EVT-00047,IMP-2026-007,Customs entry lodged,2026-02-21,2026-02-21,Completed
+EVT-00275,IMP-2026-040,Pre-arrival documents received,2026-05-15,2026-05-18,Completed
+EVT-00078,IMP-2026-012,File opened,2026-02-28,2026-03-01,Completed
+EVT-00214,IMP-2026-031,Duty and tax assessment,2026-05-08,2026-05-06,Completed
+EVT-00167,IMP-2026-024,Terminal release,2026-04-30,2026-05-01,COMPLETE
+EVT-00237,IMP-2026-034,Terminal release,2026-05-20,2026-05-19,Completed
+EVT-00103,IMP-2026-015, Customs entry lodged ,2026-03-31,2026-04-01,Completed
+EVT-00419,IMP-2026-060,Terminal release,2026-07-02,2026-06-29,Completed
+EVT-00381,IMP-2026-055,Documentation review complete,2026-06-17,2026-06-16,Completed
+EVT-00149,IMP-2026-022,Pre-arrival documents received,2026-04-06,2026-04-05,Completed
+EVT-00428,IMP-2026-062,File opened,2026-06-18,2026-06-15,Completed
+EVT-00095,IMP-2026-014,Duty and tax assessment,2026-03-26,2026-03-23,Completed
+EVT-00205,IMP-2026-030,Pre-arrival documents received,2026-05-02,2026-04-30,Completed
+EVT-00316,IMP-2026-046,File opened,2026-05-23,2026-05-24,Done
+EVT-00179,IMP-2026-026,Duty and tax assessment,2026-04-28,2026-05-01,Completed
+EVT-00121,IMP-2026-018,Pre-arrival documents received,2026-03-28,2026-03-25,Completed
+EVT-00129,IMP-2026-019,Documentation review complete,2026-04-03,2026-04-04,Completed
+EVT-00091,IMP-2026-013,Container delivered,24/03/2026,2026-03-24,Completed
+EVT-00427,IMP-2026-061,Container delivered,2026-07-07,,In Progress
+EVT-00302,IMP-2026-044,File opened,19/05/2026,2026-05-20,completed
+EVT-00168,IMP-2026-024,Container delivered,2026-05-03,2026-05-01,Completed
+EVT-00423,IMP-2026-061,Documentation review complete,2026-06-24,2026-06-23,COMPLETE
+EVT-00340,IMP-2026-049,Duty and tax assessment,2026-06-04,2026-05-31,completed
+EVT-00099,IMP-2026-015,File opened,2026-03-18,2026-03-17,Completed
+EVT-00421,IMP-2026-061,File opened,2026-06-17,2026-06-14,Completed
+EVT-00178,IMP-2026-026,Documentation review complete,2026-04-25,2026-04-21,completed
+EVT-00131,IMP-2026-019,Customs entry lodged,2026-04-09,2026-04-09,completed
+EVT-00120,IMP-2026-018,File opened,2026-03-24,2026-03-19,Completed
+EVT-00005,IMP-2026-001, Customs entry lodged ,2026-01-28,2026-01-27,Completed
+EVT-00058,IMP-2026-009,Pre-arrival documents received,2026-02-21,2026-02-22,Done
+EVT-00286,IMP-2026-041,Terminal release,2026-05-29,2026-05-24,completed
+EVT-00090,IMP-2026-013,Terminal release,2026-03-21,2026-03-22,Completed
+EVT-00172,IMP-2026-025,Duty and tax assessment,2026-04-24,2026-04-23,completed
+EVT-00033,IMP-2026-005,Customs entry lodged,2026-02-15,2026-02-11,Completed
+EVT-00225,IMP-2026-033,File opened,2026-05-01,2026-05-02,Completed
+EVT-00138,IMP-2026-020,Customs entry lodged,2026-04-09,2026-04-10,Completed
+EVT-00407,IMP-2026-059,File opened,2026-06-12,2026-06-07,completed
+EVT-00389,IMP-2026-056,Duty and tax assessment,2026-06-20,2026-06-20,Completed
+EVT-00002,IMP-2026-001,Pre-arrival documents received,2026-01-19,2026-01-17,completed
+EVT-00395,IMP-2026-057,Documentation review complete,2026-06-18,2026-06-17,Completed
+EVT-00042,IMP-2026-006,Container delivered,2026-02-28,2026-02-28,Completed
+EVT-00141,IMP-2026-021,File opened,2026-03-28,2026-03-31,Completed
+EVT-00074,IMP-2026-011,Duty and tax assessment,2026-03-05,2026-03-05,Completed
+EVT-00183,IMP-2026-027,File opened,2026-04-21,2026-04-21,Completed
+EVT-00013,IMP-2026-002,Terminal release,2026-02-04,2026-02-04,Completed
+EVT-00386,IMP-2026-056,File opened,2026-06-10,2026-06-09,completed
+EVT-00066,IMP-2026-010,Documentation review complete,2026-02-25,2026-02-22,Completed
+EVT-00447,IMP-2026-064,Terminal release,2026-07-07,,Open
+EVT-00358,IMP-2026-052,File opened,2026-06-03,2026-06-02,COMPLETE
+EVT-00399,IMP-2026-057,Container delivered,2026-07-01,2026-06-30,Completed
+EVT-00323,IMP-2026-047,File opened,2026-05-24,2026-05-24,Completed
+EVT-00201,IMP-2026-029,Customs entry lodged,2026-05-09,2026-05-08,completed
+EVT-00083,IMP-2026-012,Terminal release,2026-03-17,2026-03-16,Completed
+EVT-00016,IMP-2026-003,Pre-arrival documents received,2026-01-31,2026-02-02,Completed
+EVT-00416,IMP-2026-060,Documentation review complete,2026-06-22,2026-06-24,Completed
+EVT-00343,IMP-2026-049,Container delivered,2026-06-14,2026-06-11,Completed
+EVT-00037,IMP-2026-006,Pre-arrival documents received,2026-02-12,2026-02-10,Completed
+EVT-00293,IMP-2026-042,Terminal release,2026-05-31,2026-06-02,Completed
+EVT-00391,IMP-2026-056,Terminal release,2026-06-27,2026-06-29,Completed
+EVT-00175,IMP-2026-025,container delivered,2026-05-04,2026-05-03,Done
+EVT-00354,IMP-2026-051,Duty and tax assessment,2026-06-12,2026-06-08,Completed
+EVT-00317,IMP-2026-046,Pre-arrival documents received,2026-05-27,2026-05-30,Completed
+EVT-00414,IMP-2026-060,File opened,2026-06-15,2026-06-14,Completed
+EVT-00352,IMP-2026-051,Pre-arrival documents received,2026-06-06,2026-06-06,Completed
+EVT-00438,IMP-2026-063,Duty and tax assessment,2026-06-30,TBD,Open
+EVT-00158,IMP-2026-023,Duty and tax assessment,2026-04-15,2026-04-14,Completed
+EVT-00153,IMP-2026-022,Terminal release,2026-04-19,2026-04-27,Completed
+EVT-00132,IMP-2026-019,Terminal release,2026-04-13,2026-04-13,Completed
+EVT-00136,IMP-2026-020,Documentation review complete,2026-04-03,2026-04-03,Done
+EVT-00304,IMP-2026-044,Documentation review complete,2026-05-26,2026-05-26,Completed
+EVT-00310,IMP-2026-045,Pre-arrival documents received,2026-05-25,2026-05-23,completed
+EVT-00159,IMP-2026-023,Customs entry lodged,2026-04-18,2026-04-17,Completed
+EVT-00127,IMP-2026-019,File opened,2026-03-27,2026-03-26,completed
+EVT-00373,IMP-2026-054,Pre-arrival documents received,2026-06-08,2026-06-08,Completed
+EVT-00376,IMP-2026-054,Customs entry lodged,2026-06-17,2026-06-19,COMPLETE
+EVT-00080,IMP-2026-012,DOCUMENTATION REVIEW COMPLETE,2026-03-07,2026-03-07,Completed
+EVT-00396,IMP-2026-057,Duty and tax assessment,2026-06-21,2026-06-22,Completed
+EVT-00197,IMP-2026-029,File opened,2026-04-26,2026-04-25,Completed
+EVT-00415,IMP-2026-060,Pre-arrival documents received,19/06/2026,2026-06-17,completed
+EVT-00217,IMP-2026-031,Container delivered,2026-05-18,2026-05-16,Completed
+EVT-00402,IMP-2026-058,Documentation review complete,2026-06-18,2026-06-21,Completed
+EVT-00244,IMP-2026-035,Terminal release,2026-05-21,2026-05-23,Completed
+EVT-00051,IMP-2026-008,Pre-arrival documents received,2026-02-17,2026-02-26,Completed
+EVT-00338,IMP-2026-049,Pre-arrival documents received,29/05/2026,2026-05-27,Completed
+EVT-00271,IMP-2026-039,Customs entry lodged,2026-05-23,2026-06-04,Completed
+EVT-00442,IMP-2026-064,File opened,2026-06-20,2026-06-19,Completed
+EVT-00246,IMP-2026-036,File opened,2026-05-06,2026-05-04,Completed
+EVT-00308,IMP-2026-044,Container delivered,2026-06-08,2026-06-09,completed
+EVT-00129,IMP-2026-019,Documentation review complete,2026-04-03,2026-04-04,Completed
+EVT-00332,IMP-2026-048,Documentation review complete,2026-05-31,2026-06-02,Completed
+EVT-00272,IMP-2026-039, Terminal release ,2026-05-27,2026-06-04,Completed
+EVT-00269,IMP-2026-039,Documentation review complete,2026-05-17,2026-05-24,Completed
+EVT-00044,IMP-2026-007,Pre-arrival documents received,2026-02-12,2026-02-14,Completed
+EVT-00251,IMP-2026-036,Terminal release,2026-05-23,2026-05-23,Completed
+EVT-00255,IMP-2026-037,Documentation review complete,2026-05-14,2026-05-11,Completed
+EVT-00344,IMP-2026-050,File opened,2026-05-26,2026-05-29,Completed
+EVT-00031,IMP-2026-005,Documentation review complete,2026-02-09,2026-02-08,Completed
+EVT-00305,IMP-2026-044,Duty and tax assessment,2026-05-29,2026-05-30,Completed
+EVT-00364,IMP-2026-052,Container delivered,2026-06-23,,Open
+EVT-00408,IMP-2026-059,Pre-arrival documents received,2026-06-16,2026-06-14,COMPLETE
+EVT-00252,IMP-2026-036,Container delivered,2026-05-26,2026-05-26,Done
+EVT-00439,IMP-2026-063,Customs entry lodged,2026-07-03,,Pending
+EVT-00125,IMP-2026-018,Terminal release,2026-04-10,2026-04-14,Completed
+EVT-00204,IMP-2026-030,File opened,2026-04-28,2026-04-30,completed
+EVT-00062,IMP-2026-009,TERMINAL RELEASE,2026-03-06,2026-03-05,Completed
+EVT-00161,IMP-2026-023, Container delivered ,2026-04-25,2026-04-24,Completed
+EVT-00236,IMP-2026-034,Customs entry lodged,2026-05-16,2026-05-18,Completed
+EVT-90003,IMP-2026-998,Customs entry lodged,2026-06-02,2026-06-03,Completed
+EVT-00040,IMP-2026-006,Customs entry lodged,2026-02-21,2026-02-23,Completed
+EVT-00052,IMP-2026-008,Documentation review complete,2026-02-20,2026-02-26,Completed
+EVT-00318,IMP-2026-046,Documentation review complete,2026-05-30,2026-05-30,Completed
+EVT-00210,IMP-2026-030,Container delivered,2026-05-18,2026-05-18,Completed
+EVT-00187,IMP-2026-027,Customs entry lodged,2026-05-04,2026-05-01,Completed
+EVT-00060,IMP-2026-009,Duty and tax assessment,2026-02-27,2026-02-28,Completed
+EVT-00234,IMP-2026-034, Documentation review complete ,2026-05-10,2026-05-08,Completed
+EVT-00412,IMP-2026-059,Terminal release,2026-06-29,2026-06-29,Completed
+EVT-00021,IMP-2026-003,Container delivered,2026-02-16,2026-02-15,Completed
+EVT-00277,IMP-2026-040,Duty and tax assessment,2026-05-21,2026-05-24,completed
+EVT-00135,IMP-2026-020,Pre-arrival documents received,31/03/2026,2026-04-01,Completed
+EVT-00190,IMP-2026-028,file opened,2026-04-24,2026-04-27,Completed
+EVT-00160,IMP-2026-023,Terminal release,2026-04-22,2026-04-22,Completed
+EVT-00107,IMP-2026-016,Pre-arrival documents received,2026-03-23,2026-03-22,Completed
+EVT-00365,IMP-2026-053,File opened,2026-06-04,2026-06-11,Completed
+EVT-00403,IMP-2026-058,Duty and tax assessment,2026-06-21,2026-06-23,Completed
+EVT-00222,IMP-2026-032, Customs entry lodged ,2026-05-13,2026-05-17,Completed
+EVT-00038,IMP-2026-006,Documentation review complete,2026-02-15,2026-02-15,Completed
+EVT-00151,IMP-2026-022,Duty and tax assessment,2026-04-12,2026-04-23,Completed
+EVT-00294,IMP-2026-042,Container delivered,2026-06-03,2026-06-06,Completed
+EVT-00324,IMP-2026-047,Pre-arrival documents received,2026-05-28,2026-05-30,Completed
+EVT-00098,IMP-2026-014,Container delivered,2026-04-05,2026-04-08,COMPLETE
+EVT-00137,IMP-2026-020,Duty and tax assessment,2026-04-06,2026-04-04,Completed
+EVT-00270,IMP-2026-039,Duty and tax assessment,2026-05-20,2026-06-02,Completed
+EVT-00339,IMP-2026-049,Documentation review complete,2026-06-01,2026-05-31,completed
+EVT-00243,IMP-2026-035,Customs entry lodged,2026-05-17,2026-05-17,Completed
+EVT-00297,IMP-2026-043,Documentation review complete,21/05/2026,2026-05-20,Completed
+EVT-00079,IMP-2026-012,Pre-arrival documents received,2026-03-04,2026-03-05,Completed
+EVT-00111,IMP-2026-016,Terminal release,2026-04-05,2026-04-05,Completed
+EVT-00100,IMP-2026-015,Pre-arrival documents received,2026-03-22,2026-03-24,Completed
+EVT-00220,IMP-2026-032,Documentation review complete,2026-05-07,2026-05-06,completed
+EVT-00068,IMP-2026-010,Customs entry lodged,2026-03-03,2026-03-05,Completed
+EVT-00003,IMP-2026-001,Documentation review complete,2026-01-22,2026-01-22,Completed
+EVT-00113,IMP-2026-017,File opened,2026-03-23,2026-03-25,Completed
+EVT-00245,IMP-2026-035,Container delivered,2026-05-24,2026-05-25,Completed
+EVT-00264,IMP-2026-038,Customs entry lodged,2026-05-23,2026-05-29,Completed
+EVT-00420,IMP-2026-060,Container delivered,2026-07-05,,Pending
+EVT-00198,IMP-2026-029,Pre-arrival documents received,2026-04-30,2026-04-29,Completed
+EVT-00328,IMP-2026-047,Terminal release,2026-06-10,2026-06-09,completed
+EVT-00221,IMP-2026-032,Duty and tax assessment,2026-05-10,2026-05-09,Completed
+EVT-00418,IMP-2026-060,Customs entry lodged,2026-06-28,2026-06-27,Completed
+EVT-00405,IMP-2026-058,Terminal release,2026-06-28,2026-06-29,Completed
+EVT-00259,IMP-2026-037,Container delivered,2026-05-27,2026-06-02,Completed
+EVT-00173,IMP-2026-025,Customs entry lodged,2026-04-27,2026-04-29,Completed
+EVT-00096,IMP-2026-014,Customs entry lodged,2026-03-29,2026-03-29,Completed
+EVT-00206,IMP-2026-030,Documentation review complete,2026-05-05,2026-05-01,Completed
+EVT-00214,IMP-2026-031,Duty and tax assessment,2026-05-08,2026-05-06,Completed
+EVT-00086,IMP-2026-013,Pre-arrival documents received,2026-03-08,2026-03-05,Completed
+EVT-00034,IMP-2026-005,Terminal release,2026-02-19,2026-02-17,Completed
+EVT-00263,IMP-2026-038,Duty and tax assessment,2026-05-20,2026-05-20,Completed
+EVT-00026,IMP-2026-004,Customs entry lodged,2026-02-11,2026-02-18,Completed
+EVT-00050,IMP-2026-008,File opened,2026-02-13,2026-02-21,Completed
+EVT-00268,IMP-2026-039,Pre-arrival documents received,2026-05-14,2026-05-15,Completed
+EVT-00118,IMP-2026-017,Terminal release,2026-04-09,2026-04-25,Completed
+EVT-00355,IMP-2026-051,Customs entry lodged,2026-06-15,2026-06-14,Completed
+EVT-00313,IMP-2026-045,Customs entry lodged,2026-06-03,2026-05-31,Completed
+EVT-00247,IMP-2026-036,Pre-arrival documents received,2026-05-10,2026-05-09,Completed
+EVT-00126,IMP-2026-018,Container delivered,2026-04-13,2026-04-17,Completed
+EVT-00076,IMP-2026-011,Terminal release,2026-03-12,2026-03-13,Completed
+EVT-00256,IMP-2026-037,Duty and tax assessment,2026-05-17,2026-05-24,Completed
+EVT-00230,IMP-2026-033,Terminal release,2026-05-18,2026-05-20,Completed
+EVT-00429,IMP-2026-062,Pre-arrival documents received,2026-06-22,2026-06-19,Completed
+EVT-00337,IMP-2026-049,File opened,2026-05-25,2026-05-25,Completed
+EVT-00145,IMP-2026-021,Customs entry lodged,2026-04-10,2026-04-11,Completed
+EVT-00303,IMP-2026-044,Pre-arrival documents received,2026-05-23,2026-05-20,Completed
+EVT-00202,IMP-2026-029,Terminal release,2026-05-13,2026-05-11,Completed
+EVT-00298,IMP-2026-043,Duty and tax assessment,2026-05-24,2026-05-23,Completed
+EVT-00370,IMP-2026-053,Terminal release,2026-06-21,2026-06-20,Completed
+EVT-00092,IMP-2026-014,File opened,2026-03-16,2026-03-15,Completed
+EVT-00434,IMP-2026-062,Container delivered,2026-07-08,,Open
+EVT-00104,IMP-2026-015,Terminal release,2026-04-04,2026-04-12,Completed
+EVT-00152,IMP-2026-022,Customs entry lodged,2026-04-15,2026-04-24,Completed
+EVT-00056,IMP-2026-008,Container delivered,2026-03-05,2026-03-18,Completed
+EVT-00307,IMP-2026-044,Terminal release,2026-06-05,2026-06-02,Completed
+EVT-00110,IMP-2026-016,Customs entry lodged,2026-04-01,2026-04-01,Completed
+EVT-00075,IMP-2026-011,Customs entry lodged,2026-03-08,2026-03-08,Completed
+EVT-00177,IMP-2026-026,Pre-arrival documents received,2026-04-22,2026-04-21,Completed
+EVT-00361,IMP-2026-052,Duty and tax assessment,13/06/2026,2026-06-15,Completed
+EVT-00019,IMP-2026-003,Customs entry lodged,2026-02-09,2026-02-08,Completed
+EVT-00260,IMP-2026-038,File opened,2026-05-10,2026-05-14,Completed
+EVT-00326,IMP-2026-047,Duty and tax assessment,2026-06-03,2026-05-31,completed
+EVT-00232,IMP-2026-034,File opened,2026-05-03,2026-05-01,Completed
+EVT-00171,IMP-2026-025,Documentation review complete,2026-04-21,2026-04-23,completed
+EVT-00088,IMP-2026-013,Duty and tax assessment,2026-03-14,2026-03-18,completed
+EVT-00055,IMP-2026-008,Terminal release,2026-03-02,2026-03-15,completed
+EVT-00188,IMP-2026-027,Terminal release,2026-05-08,2026-05-06,Completed
+EVT-00349,IMP-2026-050,Terminal release,2026-06-12,2026-06-11,Completed
+EVT-00108,IMP-2026-016,Documentation review complete,2026-03-26,2026-03-23,Completed
+EVT-00224,IMP-2026-032,Container delivered,2026-05-20,2026-05-23,Completed
+EVT-00077,IMP-2026-011,Container delivered,2026-03-15,2026-03-15,Completed
+EVT-00208,IMP-2026-030,Customs entry lodged,2026-05-11,2026-05-11,Completed
+EVT-00325,IMP-2026-047,Documentation review complete,2026-05-31,2026-05-31,Completed
+EVT-00334,IMP-2026-048,Customs entry lodged,2026-06-06,2026-06-04,Completed
+EVT-00289,IMP-2026-042,Pre-arrival documents received,2026-05-18,2026-05-25,Completed
+EVT-00443,IMP-2026-064,Pre-arrival documents received,2026-06-24,2026-06-19,COMPLETE
+EVT-00039,IMP-2026-006,Duty and tax assessment,2026-02-18,2026-02-18,Done
+EVT-91001,IMP-2026-004,Bond cancellation,2026-06-10,,Pending
+EVT-00273,IMP-2026-039,Container delivered,2026-05-30,2026-06-04,completed
+EVT-00440,IMP-2026-063,Terminal release,2026-07-07,,In Progress
+EVT-00383,IMP-2026-055,Customs entry lodged,2026-06-23,2026-06-22,Completed
+EVT-00228,IMP-2026-033,Duty and tax assessment,2026-05-11,2026-05-08,COMPLETE
+EVT-00212,IMP-2026-031,Pre-arrival documents received,2026-05-02,2026-05-02,Completed
+EVT-00345,IMP-2026-050,Pre-arrival documents received,2026-05-30,2026-06-01,completed
+EVT-00142,IMP-2026-021,pre-arrival documents received,2026-04-01,2026-03-31,Completed
+EVT-00363,IMP-2026-052,Terminal release,2026-06-20,2026-06-16,completed
+EVT-00282,IMP-2026-041,Pre-arrival documents received,2026-05-16,2026-05-17,Completed
+EVT-00007,IMP-2026-001,Container delivered,2026-02-04,2026-02-03,Completed
+EVT-00288,IMP-2026-042,File opened,2026-05-14,2026-05-16,Completed
+EVT-00331,IMP-2026-048,pre-arrival documents received,2026-05-28,2026-05-28,Completed
+EVT-00001,IMP-2026-001,File opened,2026-01-15,2026-01-17,Completed
+EVT-00154,IMP-2026-022,Container delivered,2026-04-22,2026-04-27,Completed
+EVT-00258,IMP-2026-037,Terminal release,2026-05-24,2026-05-28,COMPLETE
+EVT-00378,IMP-2026-054, Container delivered ,2026-06-24,2026-06-24,Completed
+EVT-00073,IMP-2026-011,Documentation review complete,2026-03-02,2026-03-05,Completed
+EVT-00330,IMP-2026-048,File opened,2026-05-24,2026-05-23,Completed
+EVT-00139,IMP-2026-020,Terminal release,2026-04-13,2026-04-26,Completed
+EVT-00401,IMP-2026-058,Pre-arrival documents received,2026-06-15,2026-06-16,Completed
+EVT-00011,IMP-2026-002,Duty and tax assessment,2026-01-28,2026-01-28,Completed
+EVT-00093,IMP-2026-014,Pre-arrival documents received,2026-03-20,2026-03-22,Completed
+EVT-00025,IMP-2026-004,Duty and tax assessment,2026-02-08,2026-02-18,completed
+EVT-00045,IMP-2026-007,Documentation review complete,2026-02-15,2026-02-14,Completed
+EVT-00119,IMP-2026-017,Container delivered,2026-04-12,2026-04-25,Completed
+EVT-00242,IMP-2026-035,Duty and tax assessment,2026-05-14,2026-05-14,Completed
+EVT-00274,IMP-2026-040,File opened,2026-05-11,2026-05-07,Completed
+EVT-00329,IMP-2026-047, Container delivered ,2026-06-13,2026-06-10,completed
+EVT-00413,IMP-2026-059, Container delivered ,2026-07-02,,In Progress
+EVT-00296,IMP-2026-043,Pre-arrival documents received,2026-05-18,2026-05-19,Completed
+EVT-00233,IMP-2026-034,Pre-arrival documents received,2026-05-07,2026-05-05,Completed
+EVT-00279,IMP-2026-040,Terminal release,2026-05-28,2026-05-27,Completed
+EVT-00409,IMP-2026-059,Documentation review complete,2026-06-19,2026-06-20,Completed
+EVT-00342,IMP-2026-049,Terminal release,2026-06-11,2026-06-10,Completed
+EVT-00410,IMP-2026-059,Duty and tax assessment,2026-06-22,2026-06-20,Completed
+EVT-00176,IMP-2026-026,File opened,2026-04-18,2026-04-18,Completed
+EVT-00196,IMP-2026-028,Container delivered,2026-05-14,2026-05-15,Completed
+EVT-00010,IMP-2026-002,Documentation review complete,2026-01-25,2026-01-25,Completed
+EVT-00020,IMP-2026-003,Terminal release,2026-02-13,2026-02-11,Done
+EVT-00065,IMP-2026-010,Pre-arrival documents received,2026-02-22,2026-02-22,COMPLETE
+EVT-00292,IMP-2026-042,Customs entry lodged,2026-05-27,2026-05-27,Completed
+EVT-00143,IMP-2026-021,Documentation review complete,2026-04-04,2026-04-04,Completed
+EVT-00227,IMP-2026-033,Documentation review complete,2026-05-08,2026-05-06,Completed
+EVT-00105,IMP-2026-015,Container delivered,2026-04-07,2026-04-12,Completed
+EVT-00012,IMP-2026-002,Customs entry lodged,2026-01-31,2026-01-31,Completed
+EVT-00192,IMP-2026-028,Documentation review complete,2026-05-01,2026-05-03,Completed
+EVT-00417,IMP-2026-060,Duty and tax assessment,2026-06-25,2026-06-26,Completed
+EVT-00431,IMP-2026-062,Duty and tax assessment,2026-06-28,2026-06-28,Completed
+EVT-00400,IMP-2026-058,File opened,2026-06-11,2026-06-12,Completed
+EVT-00184,IMP-2026-027,Pre-arrival documents received,2026-04-25,2026-04-21,Completed
+EVT-00248,IMP-2026-036,Documentation review complete,2026-05-13,2026-05-15,Completed
+EVT-00071,IMP-2026-011,File opened,2026-02-23,2026-02-25,Completed
+EVT-00299,IMP-2026-043,Customs entry lodged,2026-05-27,2026-05-23,Completed
+EVT-00231,IMP-2026-033,Container delivered,2026-05-21,2026-05-20,Completed
+EVT-00166,IMP-2026-024,Customs entry lodged,2026-04-26,2026-04-25,Done
+EVT-00433,IMP-2026-062,Terminal release,2026-07-05,,Pending
+EVT-00035,IMP-2026-005,container delivered,2026-02-22,2026-02-23,Completed
+EVT-00199,IMP-2026-029,Documentation review complete,2026-05-03,2026-05-03,COMPLETE
+EVT-00278,IMP-2026-040,Customs entry lodged,2026-05-24,2026-05-24,Completed
+EVT-00422,IMP-2026-061,Pre-arrival documents received,2026-06-21,2026-06-21,Completed
+EVT-00017,IMP-2026-003,Documentation review complete,2026-02-03,2026-02-03,Completed
+EVT-00193,IMP-2026-028,Duty and tax assessment,2026-05-04,2026-05-04,completed
+EVT-00411,IMP-2026-059,Customs entry lodged,2026-06-25,2026-06-24,Completed
+EVT-00069,IMP-2026-010,Terminal release,2026-03-07,2026-03-15,Completed
+EVT-00261,IMP-2026-038,Pre-arrival documents received,2026-05-14,2026-05-14,COMPLETE
+EVT-00022,IMP-2026-004,File opened,2026-01-29,2026-01-26,COMPLETE
+EVT-00144,IMP-2026-021,Duty and tax assessment,2026-04-07,2026-04-07,Completed
+EVT-00185,IMP-2026-027,Documentation review complete,2026-04-28,2026-04-29,Completed
+EVT-00249,IMP-2026-036,Duty and tax assessment,2026-05-16,2026-05-17,Done
+EVT-00213,IMP-2026-031, Documentation review complete ,2026-05-05,2026-05-04,Completed
+EVT-00442,IMP-2026-064,File opened,2026-06-20,2026-06-19,Completed
+EVT-00290,IMP-2026-042,Documentation review complete,2026-05-21,2026-05-25,Completed
+EVT-00372,IMP-2026-054,File opened,2026-06-04,2026-05-31,Completed
+EVT-00200,IMP-2026-029,Duty and tax assessment,2026-05-06,2026-05-06,Completed
+EVT-00180,IMP-2026-026,Customs entry lodged,2026-05-01,2026-05-02,Completed
+EVT-00064,IMP-2026-010,File opened,2026-02-18,2026-02-20,Completed
+EVT-00392,IMP-2026-056,Container delivered,2026-06-30,2026-06-29,completed
+EVT-00106,IMP-2026-016,File opened,2026-03-19,2026-03-16,Completed
+EVT-00218,IMP-2026-032,File opened,2026-04-30,2026-04-29,Completed
+EVT-00063,IMP-2026-009,Container delivered,2026-03-09,2026-03-09,completed
+EVT-00257,IMP-2026-037,Customs entry lodged,2026-05-20,2026-05-28,Completed
+EVT-00215,IMP-2026-031,Customs entry lodged,2026-05-11,2026-05-12,Completed
+EVT-00070,IMP-2026-010,Container delivered,2026-03-10,2026-03-16,COMPLETE
+EVT-00191,IMP-2026-028,Pre-arrival documents received,2026-04-28,2026-04-27,Completed
+EVT-00314,IMP-2026-045,Terminal release,2026-06-07,2026-06-05,COMPLETE
+EVT-00327,IMP-2026-047,Customs entry lodged,2026-06-06,2026-06-07,Completed
+EVT-00379,IMP-2026-055,File opened,2026-06-10,2026-06-10,Completed
+EVT-00366,IMP-2026-053,Pre-arrival documents received,2026-06-08,2026-06-11,Completed
+EVT-00006,IMP-2026-001,Terminal release,2026-02-01,2026-01-29,Done
+EVT-00226,IMP-2026-033,Pre-arrival documents received,2026-05-05,2026-05-04,Completed
+EVT-00107,IMP-2026-016,Pre-arrival documents received,2026-03-23,2026-03-22,Completed
+EVT-00319,IMP-2026-046,Duty and tax assessment,2026-06-02,2026-06-01,Completed
+EVT-00235,IMP-2026-034,Duty and tax assessment,2026-05-13,2026-05-08,Completed
+EVT-00018,IMP-2026-003,Duty and tax assessment,2026-02-06,2026-02-03,Completed
+EVT-00089,IMP-2026-013,Customs entry lodged,2026-03-17,2026-03-22,Completed
+EVT-00081,IMP-2026-012,Duty and tax assessment,2026-03-10,2026-03-08,COMPLETE
+EVT-00182,IMP-2026-026,Container delivered,2026-05-08,2026-05-13,completed
+EVT-00346,IMP-2026-050,Documentation review complete,2026-06-02,2026-06-05,Completed
+EVT-00157,IMP-2026-023,Documentation review complete,2026-04-12,2026-04-14,Completed
+EVT-00336,IMP-2026-048,Container delivered,2026-06-13,2026-06-10,Completed
+EVT-00435,IMP-2026-063,File opened,2026-06-20,2026-06-18,Completed
+EVT-00097,IMP-2026-014,Terminal release,2026-04-02,2026-03-30,COMPLETE
+EVT-90002,IMP-2026-999,Container delivered,2026-05-24,,Pending
+EVT-00101,IMP-2026-015,Documentation review complete,2026-03-25,2026-03-24,Completed
+EVT-00116,IMP-2026-017,Duty and tax assessment,2026-04-02,2026-04-14,Completed
+EVT-00388,IMP-2026-056,Documentation review complete,2026-06-17,2026-06-16,Completed
+EVT-00309,IMP-2026-045,file opened,2026-05-21,2026-05-19,Completed
+EVT-00146,IMP-2026-021,Terminal release,2026-04-14,2026-04-13,Completed
+EVT-00341,IMP-2026-049,Customs entry lodged,2026-06-07,2026-06-10,COMPLETE
+EVT-00394,IMP-2026-057,Pre-arrival documents received,2026-06-15,2026-06-14,Completed
+EVT-00054,IMP-2026-008,Customs entry lodged,2026-02-26,2026-03-08,Done
+EVT-00109,IMP-2026-016,Duty and tax assessment,2026-03-29,2026-04-01,Completed
+EVT-00150,IMP-2026-022,Documentation review complete,2026-04-09,2026-04-15,Completed
+EVT-00406,IMP-2026-058, Container delivered ,2026-07-01,2026-06-29,Completed
+EVT-00322,IMP-2026-046,Container delivered,2026-06-12,2026-06-12,Completed
+EVT-00448,IMP-2026-064,Container delivered,2026-07-10,N/A,Pending
+EVT-00049,IMP-2026-007,Container delivered,2026-02-28,2026-03-13,COMPLETE
+EVT-00061,IMP-2026-009,Customs entry lodged,2026-03-02,2026-03-02,Completed
+EVT-00250,IMP-2026-036,Customs entry lodged,19/05/2026,2026-05-22,Completed
+EVT-00315,IMP-2026-045,Container delivered,2026-06-10,2026-06-14,Completed
+EVT-00084,IMP-2026-012,Container delivered,2026-03-20,2026-03-19,completed
+EVT-00216,IMP-2026-031,Terminal release,2026-05-15,2026-05-12,Completed
+EVT-00130,IMP-2026-019,Duty and tax assessment,2026-04-06,2026-04-07,Done
+EVT-00114,IMP-2026-017,Pre-arrival documents received,2026-03-27,2026-03-29,Completed
+EVT-00254,IMP-2026-037,Pre-arrival documents received,2026-05-11,2026-05-11,Completed
+EVT-00048,IMP-2026-007,Terminal release,2026-02-25,2026-03-06,Completed
+EVT-00445,IMP-2026-064,Duty and tax assessment,2026-06-30,2026-06-28,Completed
+EVT-00117,IMP-2026-017,Customs entry lodged,2026-04-05,2026-04-18,Completed
+EVT-00053,IMP-2026-008,Duty and tax assessment,2026-02-23,2026-02-27,Completed
+EVT-00398,IMP-2026-057,TERMINAL RELEASE,2026-06-28,,Open
+EVT-00140,IMP-2026-020,Container delivered,2026-04-16,2026-04-26,Completed
+EVT-00362,IMP-2026-052,Customs entry lodged,2026-06-16,2026-06-15,Completed
+EVT-00280,IMP-2026-040,Container delivered,2026-05-31,2026-06-01,Completed
+EVT-00239,IMP-2026-035,File opened,2026-05-04,2026-05-10,completed
+EVT-00024,IMP-2026-004,Documentation review complete,2026-02-05,2026-02-04,Completed
+EVT-00360,IMP-2026-052,Documentation review complete,2026-06-10,2026-06-09,Completed
+EVT-00156,IMP-2026-023,Pre-arrival documents received,2026-04-09,2026-04-08,Completed
+EVT-00008,IMP-2026-002,FILE OPENED,2026-01-18,2026-01-15,Completed
+EVT-00195,IMP-2026-028,Terminal release,2026-05-11,2026-05-13,Completed
+EVT-00276,IMP-2026-040,Documentation review complete,2026-05-18,2026-05-20,completed
+EVT-00404,IMP-2026-058,Customs entry lodged,2026-06-24,2026-06-23,completed
+EVT-00122,IMP-2026-018,Documentation review complete,2026-03-31,2026-03-26,Completed
+EVT-00295,IMP-2026-043,File opened,2026-05-14,2026-05-12,Completed
+EVT-00082,IMP-2026-012,Customs entry lodged,2026-03-13,2026-03-16,Completed
+EVT-00211,IMP-2026-031,File opened,2026-04-28,2026-04-24,Completed
+EVT-00030,IMP-2026-005,Pre-arrival documents received,2026-02-06,2026-02-07,Completed
+EVT-00163,IMP-2026-024,Pre-arrival documents received,2026-04-17,2026-04-18,COMPLETE
+EVT-91002,IMP-2026-010,Bond cancellation,2026-06-15,,Pending
+EVT-00028,IMP-2026-004,Container delivered,2026-02-18,2026-02-27,Completed
+EVT-00368,IMP-2026-053,Duty and tax assessment,2026-06-14,2026-06-12,Completed
+EVT-00134,IMP-2026-020, File opened ,2026-03-27,2026-03-26,completed
+EVT-00169,IMP-2026-025,File opened,2026-04-14,2026-04-12,Completed
+EVT-00009,IMP-2026-002,Pre-arrival documents received,2026-01-22,2026-01-25,Completed
+EVT-00384,IMP-2026-055,Terminal release,2026-06-27,2026-06-25,Completed
+EVT-00426,IMP-2026-061,terminal release,2026-07-04,N/A,In Progress
+EVT-00291,IMP-2026-042,Duty and tax assessment,2026-05-24,2026-05-26,Completed
+EVT-00424,IMP-2026-061,Duty and tax assessment,2026-06-27,2026-06-29,completed
+EVT-00094,IMP-2026-014,Documentation review complete,2026-03-23,2026-03-23,completed
+EVT-00046,IMP-2026-007,Duty and tax assessment,2026-02-18,2026-02-16,Completed
+EVT-00253,IMP-2026-037,File opened,2026-05-07,2026-05-02,Completed
+EVT-00015,IMP-2026-003,File opened,2026-01-27,2026-01-25,Completed
+EVT-00147,IMP-2026-021,Container delivered,2026-04-17,2026-04-17,Completed
+EVT-00393,IMP-2026-057,File opened,2026-06-11,2026-06-06,Completed
+EVT-00085,IMP-2026-013,File opened,2026-03-04,2026-03-02,Completed
+EVT-00359,IMP-2026-052,Pre-arrival documents received,2026-06-07,2026-06-02,Completed
+EVT-00357,IMP-2026-051,Container delivered,2026-06-22,2026-06-24,Completed
+EVT-90001,IMP-2026-999,Terminal release,2026-05-20,2026-05-22,Completed
+EVT-00301,IMP-2026-043,Container delivered,2026-06-03,2026-06-02,Completed
+EVT-00133,IMP-2026-019,Container delivered,16/04/2026,2026-04-17,Completed
+EVT-00374,IMP-2026-054,Documentation review complete,2026-06-11,2026-06-10,Completed

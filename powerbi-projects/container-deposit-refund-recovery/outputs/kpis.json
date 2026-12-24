@@ -1,0 +1,105 @@
+{
+  "stats": {
+    "deposit_raw_rows": 140,
+    "deposit_rows_bad_date": 0,
+    "deposit_rows_duplicate_id": 0,
+    "deposit_clean_rows": 140,
+    "deposit_container_ids_normalised": 3,
+    "refund_raw_rows": 102,
+    "refund_rows_invalid_date": 2,
+    "refund_rows_after_snapshot": 1,
+    "refund_duplicate_rows_removed": 6,
+    "refund_clean_rows": 93,
+    "refund_unmatched_rows": 4,
+    "refund_unreferenced_matched_rows": 9
+  },
+  "deposits_total_ngn": 333000000.0,
+  "deposit_rows": 140,
+  "containers_on_register": 140,
+  "deposits_without_payment_date_count": 7,
+  "deposits_without_payment_date_amount_ngn": 16000000.0,
+  "refunds_total_ngn": 205400000.0,
+  "refund_rows": 93,
+  "matched_refunds_ngn": 199350000.0,
+  "matched_refund_rows": 89,
+  "unmatched_refunds_ngn": 6050000.0,
+  "unmatched_refund_rows": 4,
+  "unreferenced_matched_refunds_ngn": 19900000.0,
+  "unreferenced_matched_refund_rows": 9,
+  "over_refund_ngn": 950000.0,
+  "over_refund_deposits": 3,
+  "control_variance_ngn": 26900000.0,
+  "control_variance_pct_of_refunds": 13.1,
+  "refund_recovery_rate_pct": 59.86,
+  "refund_recovery_rate_incl_unmatched_pct": 61.68,
+  "outstanding_net_ngn": 133650000.0,
+  "outstanding_rate_pct": 40.14,
+  "containers_with_matched_refund": 86,
+  "container_refund_rate_pct": 61.4,
+  "deposits_with_matched_refund": 86,
+  "payment_reference_coverage_pct": 90.02,
+  "open_deposits_count": 54,
+  "open_deposits_amount_ngn": 129000000.0,
+  "aged_open_deposits_gt60d_count": 30,
+  "aged_open_deposits_gt60d_amount_ngn": 73500000.0,
+  "monthly_deposits_m_ngn": {
+    "Jan": 72.0,
+    "Feb": 63.0,
+    "Mar": 66.5,
+    "Apr": 65.5,
+    "May": 66.0,
+    "Jun": 0.0
+  },
+  "monthly_matched_refunds_m_ngn": {
+    "Jan": 0.0,
+    "Feb": 4.0,
+    "Mar": 36.9,
+    "Apr": 74.0,
+    "May": 25.0,
+    "Jun": 59.45
+  },
+  "carrier_deposits_ngn": {
+    "Carrier A": 92000000.0,
+    "Carrier B": 68000000.0,
+    "Carrier C": 85000000.0,
+    "Carrier D": 88000000.0
+  },
+  "carrier_recovery_rate_pct": {
+    "Carrier A": 59.1,
+    "Carrier B": 67.2,
+    "Carrier C": 57.1,
+    "Carrier D": 57.7
+  },
+  "type_deposits_ngn": {
+    "20ft Dry": 93000000.0,
+    "40ft Dry": 120000000.0,
+    "40ft Reefer": 120000000.0
+  },
+  "type_recovery_rate_pct": {
+    "20ft Dry": 59.4,
+    "40ft Dry": 61.2,
+    "40ft Reefer": 58.9
+  },
+  "control_buckets": [
+    {
+      "bucket": "Unmatched refunds (no deposit record)",
+      "rows": 4,
+      "amount_ngn": 6050000.0
+    },
+    {
+      "bucket": "Matched refunds without payment reference",
+      "rows": 9,
+      "amount_ngn": 19900000.0
+    },
+    {
+      "bucket": "Over-refunds above deposit amount",
+      "rows": 3,
+      "amount_ngn": 950000.0
+    },
+    {
+      "bucket": "TOTAL CONTROL VARIANCE",
+      "rows": null,
+      "amount_ngn": 26900000.0
+    }
+  ]
+}

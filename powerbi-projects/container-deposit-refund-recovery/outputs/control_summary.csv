@@ -1,0 +1,5 @@
+bucket,rows,amount_ngn
+Unmatched refunds (no deposit record),4.0,6050000.0
+Matched refunds without payment reference,9.0,19900000.0
+Over-refunds above deposit amount,3.0,950000.0
+TOTAL CONTROL VARIANCE,,26900000.0

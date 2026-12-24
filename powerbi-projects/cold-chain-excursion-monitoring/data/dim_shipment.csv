@@ -1,0 +1,33 @@
+ShipmentID,LaneName,Origin,Destination,ProductClass,SetpointBand,LowerBoundC,UpperBoundC,SensorID,ShipDate,DurationDays,ExpectedReadings
+SHP-001,Lagos-Port Harcourt,Lagos,Port Harcourt,Frozen seafood,-20 to -16 C,-20.0,-16.0,S-02,2026-01-05,10,60
+SHP-002,Lagos-Abuja,Lagos,Abuja,Chilled seafood,2 to 8 C,2.0,8.0,S-05,2026-01-07,10,60
+SHP-003,Port Harcourt-Enugu,Port Harcourt,Enugu,Chilled seafood,2 to 8 C,2.0,8.0,S-03,2026-01-09,10,60
+SHP-004,Abuja-Kano,Abuja,Kano,Frozen seafood,-20 to -16 C,-20.0,-16.0,S-03,2026-01-12,10,60
+SHP-005,Lagos-Port Harcourt,Lagos,Port Harcourt,Chilled seafood,2 to 8 C,2.0,8.0,S-06,2026-01-14,10,60
+SHP-006,Lagos-Abuja,Lagos,Abuja,Chilled seafood,2 to 8 C,2.0,8.0,S-01,2026-01-16,10,60
+SHP-007,Port Harcourt-Enugu,Port Harcourt,Enugu,Frozen seafood,-20 to -16 C,-20.0,-16.0,S-03,2026-01-19,10,60
+SHP-008,Abuja-Kano,Abuja,Kano,Chilled seafood,2 to 8 C,2.0,8.0,S-07,2026-01-21,10,60
+SHP-009,Lagos-Port Harcourt,Lagos,Port Harcourt,Chilled seafood,2 to 8 C,2.0,8.0,S-02,2026-01-23,10,60
+SHP-010,Lagos-Abuja,Lagos,Abuja,Frozen seafood,-20 to -16 C,-20.0,-16.0,S-05,2026-01-26,10,60
+SHP-011,Port Harcourt-Enugu,Port Harcourt,Enugu,Chilled seafood,2 to 8 C,2.0,8.0,S-04,2026-01-28,10,60
+SHP-012,Abuja-Kano,Abuja,Kano,Chilled seafood,2 to 8 C,2.0,8.0,S-03,2026-01-30,10,60
+SHP-013,Lagos-Port Harcourt,Lagos,Port Harcourt,Frozen seafood,-20 to -16 C,-20.0,-16.0,S-06,2026-02-02,10,60
+SHP-014,Lagos-Abuja,Lagos,Abuja,Chilled seafood,2 to 8 C,2.0,8.0,S-01,2026-02-04,10,60
+SHP-015,Port Harcourt-Enugu,Port Harcourt,Enugu,Chilled seafood,2 to 8 C,2.0,8.0,S-03,2026-02-06,10,60
+SHP-016,Abuja-Kano,Abuja,Kano,Frozen seafood,-20 to -16 C,-20.0,-16.0,S-07,2026-02-09,10,60
+SHP-017,Lagos-Port Harcourt,Lagos,Port Harcourt,Chilled seafood,2 to 8 C,2.0,8.0,S-02,2026-02-11,10,60
+SHP-018,Lagos-Abuja,Lagos,Abuja,Chilled seafood,2 to 8 C,2.0,8.0,S-05,2026-02-13,10,60
+SHP-019,Port Harcourt-Enugu,Port Harcourt,Enugu,Frozen seafood,-20 to -16 C,-20.0,-16.0,S-03,2026-02-16,10,60
+SHP-020,Abuja-Kano,Abuja,Kano,Chilled seafood,2 to 8 C,2.0,8.0,S-03,2026-02-18,10,60
+SHP-021,Lagos-Port Harcourt,Lagos,Port Harcourt,Chilled seafood,2 to 8 C,2.0,8.0,S-06,2026-02-20,10,60
+SHP-022,Lagos-Abuja,Lagos,Abuja,Frozen seafood,-20 to -16 C,-20.0,-16.0,S-01,2026-02-23,10,60
+SHP-023,Port Harcourt-Enugu,Port Harcourt,Enugu,Chilled seafood,2 to 8 C,2.0,8.0,S-08,2026-02-25,10,60
+SHP-024,Abuja-Kano,Abuja,Kano,Chilled seafood,2 to 8 C,2.0,8.0,S-07,2026-02-27,10,60
+SHP-025,Lagos-Port Harcourt,Lagos,Port Harcourt,Frozen seafood,-20 to -16 C,-20.0,-16.0,S-02,2026-03-02,10,60
+SHP-026,Lagos-Abuja,Lagos,Abuja,Chilled seafood,2 to 8 C,2.0,8.0,S-05,2026-03-04,10,60
+SHP-027,Port Harcourt-Enugu,Port Harcourt,Enugu,Chilled seafood,2 to 8 C,2.0,8.0,S-03,2026-03-06,10,60
+SHP-028,Abuja-Kano,Abuja,Kano,Frozen seafood,-20 to -16 C,-20.0,-16.0,S-03,2026-03-09,10,60
+SHP-029,Lagos-Port Harcourt,Lagos,Port Harcourt,Chilled seafood,2 to 8 C,2.0,8.0,S-06,2026-03-11,10,60
+SHP-030,Lagos-Abuja,Lagos,Abuja,Chilled seafood,2 to 8 C,2.0,8.0,S-01,2026-03-13,10,60
+SHP-031,Port Harcourt-Enugu,Port Harcourt,Enugu,Frozen seafood,-20 to -16 C,-20.0,-16.0,S-03,2026-03-16,10,60
+SHP-032,Abuja-Kano,Abuja,Kano,Chilled seafood,2 to 8 C,2.0,8.0,S-07,2026-03-18,10,60

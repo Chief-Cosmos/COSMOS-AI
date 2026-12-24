@@ -1,0 +1,11 @@
+country,cases,deaths,cfr_pct,cases_per_100k,deaths_per_100k
+South Africa,151209,2657,1.76,258.2,4.5
+Egypt,68311,2953,4.32,68.0,2.9
+Nigeria,25694,590,2.3,12.8,0.3
+Ghana,17741,112,0.63,58.3,0.4
+Algeria,13907,912,6.56,32.3,2.1
+Cameroon,12592,313,2.49,48.7,1.2
+Morocco,12533,228,1.82,34.4,0.6
+Cote dIvoire,9499,68,0.72,36.9,0.3
+Sudan,9258,572,6.18,21.6,1.3
+Democratic Republic of the Congo,7038,169,2.4,8.1,0.2

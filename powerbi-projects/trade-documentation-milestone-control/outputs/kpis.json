@@ -1,0 +1,103 @@
+{
+  "stats": {
+    "raw_event_rows": 460,
+    "duplicate_event_rows_removed": 6,
+    "rows_with_unknown_milestone": 2,
+    "rows_with_unknown_file": 4,
+    "rows_with_invalid_planned_date": 0,
+    "rows_with_unknown_status": 0,
+    "status_date_conflicts": 0,
+    "event_rows_valid": 448,
+    "events_completed": 431,
+    "events_open": 17
+  },
+  "files_tracked": 64,
+  "milestones_in_workflow": 7,
+  "events_completed": 431,
+  "events_open": 17,
+  "events_completed_pct": 96.2,
+  "on_time_completed": 256,
+  "on_time_pct": 59.4,
+  "late_completed": 175,
+  "late_completed_pct": 40.6,
+  "early_or_ontime_avg_variance_days": -1.47,
+  "avg_days_late": 3.7,
+  "max_days_late": 16,
+  "open_past_due": 2,
+  "open_past_due_pct": 11.8,
+  "open_not_yet_due": 15,
+  "files_with_past_due": 2,
+  "files_fully_completed": 57,
+  "cycle_time_avg_days": 21.9,
+  "cycle_time_median_days": 21.0,
+  "cycle_time_min_days": 9,
+  "cycle_time_max_days": 35,
+  "cycle_time_target_days": 20,
+  "cycle_time_within_target_pct": 42.1,
+  "on_time_by_milestone": {
+    "File opened": {
+      "on_time_pct": 68.8,
+      "completed": 64,
+      "avg_variance_days": -0.47,
+      "open_past_due": 0
+    },
+    "Pre-arrival documents received": {
+      "on_time_pct": 57.8,
+      "completed": 64,
+      "avg_variance_days": 0.06,
+      "open_past_due": 0
+    },
+    "Documentation review complete": {
+      "on_time_pct": 68.8,
+      "completed": 64,
+      "avg_variance_days": 0.14,
+      "open_past_due": 0
+    },
+    "Duty and tax assessment": {
+      "on_time_pct": 54.0,
+      "completed": 63,
+      "avg_variance_days": 0.75,
+      "open_past_due": 0
+    },
+    "Customs entry lodged": {
+      "on_time_pct": 56.7,
+      "completed": 60,
+      "avg_variance_days": 1.15,
+      "open_past_due": 0
+    },
+    "Terminal release": {
+      "on_time_pct": 55.9,
+      "completed": 59,
+      "avg_variance_days": 1.14,
+      "open_past_due": 1
+    },
+    "Container delivered": {
+      "on_time_pct": 52.6,
+      "completed": 57,
+      "avg_variance_days": 1.7,
+      "open_past_due": 1
+    }
+  },
+  "bottleneck_milestone": "Container delivered",
+  "bottleneck_on_time_pct": 52.6,
+  "cycle_time_by_open_month_days": {
+    "Jan": 22.5,
+    "Feb": 22.5,
+    "Mar": 26.3,
+    "Apr": 21.5,
+    "May": 20.8,
+    "Jun": 19.1
+  },
+  "on_time_by_cargo_mode_pct": {
+    "Air freight": 56.0,
+    "Sea freight": 61.0
+  },
+  "on_time_pct_monthly": {
+    "Jan": 78.6,
+    "Feb": 58.7,
+    "Mar": 56.6,
+    "Apr": 50.0,
+    "May": 60.9,
+    "Jun": 62.9
+  }
+}

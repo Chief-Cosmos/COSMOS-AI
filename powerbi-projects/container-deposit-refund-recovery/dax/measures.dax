@@ -1,0 +1,120 @@
+// Container deposit & refund reconciliation — DAX measures
+// Synthetic data. Model: DimDate and DimContainer filter both FactDeposits and FactRefunds
+// (single-direction, one-to-many). Mirrors build_container_refunds.py.
+
+Total Deposits Paid =
+SUM(FactDeposits[DepositAmount])
+
+Deposit Count =
+COUNTROWS(FactDeposits)
+
+Total Refunds Received =
+SUM(FactRefunds[RefundAmount])
+
+Refund Rows =
+COUNTROWS(FactRefunds)
+
+Matched Refunds =
+CALCULATE([Total Refunds Received], FactRefunds[IsMatched] = 1)
+
+Matched Refund Rows =
+CALCULATE(COUNTROWS(FactRefunds), FactRefunds[IsMatched] = 1)
+
+Unmatched Refunds =
+CALCULATE([Total Refunds Received], FactRefunds[IsMatched] = 0)
+
+Unmatched Refund Rows =
+CALCULATE(COUNTROWS(FactRefunds), FactRefunds[IsMatched] = 0)
+
+Unreferenced Matched Refunds =
+CALCULATE(
+    [Total Refunds Received],
+    FactRefunds[IsMatched] = 1,
+    FactRefunds[HasPaymentReference] = 0
+)
+
+Unreferenced Matched Refund Rows =
+CALCULATE(
+    COUNTROWS(FactRefunds),
+    FactRefunds[IsMatched] = 1,
+    FactRefunds[HasPaymentReference] = 0
+)
+
+// Over-refund = matched refunds received against a deposit in excess of the deposit paid.
+Over-Refund Amount =
+SUMX(
+    FactDeposits,
+    VAR DepositKey = FactDeposits[DepositID]
+    VAR DepositPaid = FactDeposits[DepositAmount]
+    VAR Refunded =
+        CALCULATE(
+            SUM(FactRefunds[RefundAmount]),
+            FactRefunds[IsMatched] = 1,
+            FactRefunds[DepositID] = DepositKey
+        )
+    RETURN MAX(0, Refunded - DepositPaid)
+)
+
+Over-Refund Deposits =
+COUNTROWS(
+    FILTER(
+        FactDeposits,
+        VAR DepositKey = FactDeposits[DepositID]
+        VAR Refunded =
+            CALCULATE(
+                SUM(FactRefunds[RefundAmount]),
+                FactRefunds[IsMatched] = 1,
+                FactRefunds[DepositID] = DepositKey
+            )
+        RETURN Refunded > FactDeposits[DepositAmount]
+    )
+)
+
+// Control variance = refunds we cannot attach to a deposit + matched refunds with no
+// payment reference + over-refunds above the deposit amount.
+Control Variance =
+[Unmatched Refunds] + [Unreferenced Matched Refunds] + [Over-Refund Amount]
+
+Control Variance % of Refunds =
+DIVIDE([Control Variance], [Total Refunds Received])
+
+// Period recovery ratios — matched refunds received divided by deposits paid.
+// These are cash-in / cash-out ratios for the period, not cohort or lifetime recovery rates.
+Refund Recovery Rate % =
+DIVIDE([Matched Refunds], [Total Deposits Paid])
+
+Recovery Rate incl. Unmatched % =
+DIVIDE([Total Refunds Received], [Total Deposits Paid])
+
+Outstanding Net =
+[Total Deposits Paid] - [Matched Refunds]
+
+Outstanding Rate % =
+DIVIDE([Outstanding Net], [Total Deposits Paid])
+
+Containers With Deposit =
+DISTINCTCOUNT(FactDeposits[ContainerID])
+
+Containers With Matched Refund =
+CALCULATE(
+    DISTINCTCOUNT(FactRefunds[ContainerID]),
+    FactRefunds[IsMatched] = 1
+)
+
+Container-Level Refund Rate % =
+DIVIDE([Containers With Matched Refund], [Containers With Deposit])
+
+Payment Reference Coverage % =
+DIVIDE(
+    CALCULATE([Matched Refunds], FactRefunds[HasPaymentReference] = 1),
+    [Matched Refunds]
+)
+
+Deposits Without Payment Date =
+CALCULATE(COUNTROWS(FactDeposits), FactDeposits[HasPaymentDate] = 0)
+
+Deposits Without Payment Date Amount =
+CALCULATE(SUM(FactDeposits[DepositAmount]), FactDeposits[HasPaymentDate] = 0)
+
+// Reference: use [Refund Recovery Rate %] with DimContainer[Carrier] or [ContainerType]
+// for the carrier/type bar charts. Unmatched refunds sit under Carrier = "Unassigned".

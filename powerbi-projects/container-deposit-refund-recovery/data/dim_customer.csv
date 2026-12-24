@@ -1,0 +1,11 @@
+CustomerID,CustomerName,Segment
+CUST-01,Customer A,Freight forwarder
+CUST-02,Customer B,Manufacturer
+CUST-03,Customer C,Manufacturer
+CUST-04,Customer D,Freight forwarder
+CUST-05,Customer E,Manufacturer
+CUST-06,Customer F,Freight forwarder
+CUST-07,Customer G,Freight forwarder
+CUST-08,Customer H,Distributor
+CUST-09,Customer I,Distributor
+CUST-10,Customer J,Trader

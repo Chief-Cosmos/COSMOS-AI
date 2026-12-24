@@ -1,0 +1,62 @@
+{
+  "raw_rows": 1928,
+  "clean_rows": 1920,
+  "dropped_duplicates": 5,
+  "dropped_unknown_shipment": 3,
+  "valid_readings": 1881,
+  "invalid_readings": 39,
+  "invalid_reading_rate_pct": 2.03,
+  "excursion_readings": 72,
+  "excursion_rate_pct": 3.83,
+  "shipments_monitored": 32,
+  "shipments_with_excursion": 26,
+  "shipments_with_excursion_pct": 81.2,
+  "excursion_free_rate_pct": 18.8,
+  "top_lane": "Port Harcourt-Enugu",
+  "top_lane_excursion_rate_pct": 7.7,
+  "lowest_lane": "Lagos-Abuja",
+  "lowest_lane_excursion_rate_pct": 1.1,
+  "top_sensor": "S-03",
+  "top_sensor_excursion_rate_pct": 7.7,
+  "weekly_excursion_rate_pct": {
+    "W02": 1.1,
+    "W03": 6.8,
+    "W04": 2.8,
+    "W05": 2.8,
+    "W06": 5.7,
+    "W07": 0.6,
+    "W08": 5.1,
+    "W09": 2.3,
+    "W10": 4.6,
+    "W11": 5.7,
+    "W12": 4.4,
+    "W13": 0.0
+  },
+  "lane_excursion_rate_pct": {
+    "Lagos-Abuja": 1.1,
+    "Lagos-Port Harcourt": 2.1,
+    "Abuja-Kano": 4.5,
+    "Port Harcourt-Enugu": 7.7
+  },
+  "sensor_excursion_rate_pct": {
+    "S-03": 7.7,
+    "S-08": 5.2,
+    "S-04": 5.0,
+    "S-06": 3.0,
+    "S-07": 2.5,
+    "S-02": 1.3,
+    "S-05": 1.3,
+    "S-01": 0.8
+  },
+  "top_shipments_by_excursion_readings": {
+    "SHP-027": 7,
+    "SHP-019": 7,
+    "SHP-003": 6,
+    "SHP-004": 6,
+    "SHP-012": 4
+  },
+  "product_excursion_rate_pct": {
+    "Chilled seafood": 3.31,
+    "Frozen seafood": 4.81
+  }
+}

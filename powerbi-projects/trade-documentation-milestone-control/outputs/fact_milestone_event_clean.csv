@@ -1,0 +1,449 @@
+EventID,FileID,MilestoneID,MilestoneName,Sequence,OwnerTeam,ImporterAlias,CargoMode,Team,PlannedDateKey,PlannedDate,CompletedDateKey,ActualDate,IsCompleted,DaysVariance,IsOnTime,IsLateCompleted,IsPastDueOpen,IsNotYetDue
+EVT-00067,IMP-2026-010,M4,Duty and tax assessment,4,Finance,Importer 03,Sea freight,Team C,2026-02-28,2026-02-28,2026-03-03,2026-03-03,1,3,0,1,0,0
+EVT-00387,IMP-2026-056,M2,Pre-arrival documents received,2,Documentation,Importer 02,Air freight,Team A,2026-06-14,2026-06-14,2026-06-13,2026-06-13,1,-1,1,0,0,0
+EVT-00032,IMP-2026-005,M4,Duty and tax assessment,4,Finance,Importer 09,Air freight,Team B,2026-02-12,2026-02-12,2026-02-10,2026-02-10,1,-2,1,0,0,0
+EVT-00174,IMP-2026-025,M6,Terminal release,6,Operations,Importer 05,Air freight,Team B,2026-05-01,2026-05-01,2026-04-30,2026-04-30,1,-1,1,0,0,0
+EVT-00390,IMP-2026-056,M5,Customs entry lodged,5,Brokerage,Importer 02,Air freight,Team A,2026-06-23,2026-06-23,2026-06-25,2026-06-25,1,2,0,1,0,0
+EVT-00284,IMP-2026-041,M4,Duty and tax assessment,4,Finance,Importer 08,Air freight,Team C,2026-05-22,2026-05-22,2026-05-24,2026-05-24,1,2,0,1,0,0
+EVT-00240,IMP-2026-035,M2,Pre-arrival documents received,2,Documentation,Importer 02,Sea freight,Team C,2026-05-08,2026-05-08,2026-05-10,2026-05-10,1,2,0,1,0,0
+EVT-00102,IMP-2026-015,M4,Duty and tax assessment,4,Finance,Importer 04,Air freight,Team A,2026-03-28,2026-03-28,2026-03-25,2026-03-25,1,-3,1,0,0,0
+EVT-00207,IMP-2026-030,M4,Duty and tax assessment,4,Finance,Importer 10,Air freight,Team B,2026-05-08,2026-05-08,2026-05-11,2026-05-11,1,3,0,1,0,0
+EVT-00321,IMP-2026-046,M6,Terminal release,6,Operations,Importer 08,Sea freight,Team A,2026-06-09,2026-06-09,2026-06-09,2026-06-09,1,0,1,0,0,0
+EVT-00437,IMP-2026-063,M3,Documentation review complete,3,Compliance,Importer 03,Sea freight,Team A,2026-06-27,2026-06-27,2026-06-30,2026-06-30,1,3,0,1,0,0
+EVT-00041,IMP-2026-006,M6,Terminal release,6,Operations,Importer 07,Sea freight,Team B,2026-02-25,2026-02-25,2026-02-23,2026-02-23,1,-2,1,0,0,0
+EVT-00369,IMP-2026-053,M5,Customs entry lodged,5,Brokerage,Importer 05,Sea freight,Team C,2026-06-17,2026-06-17,2026-06-15,2026-06-15,1,-2,1,0,0,0
+EVT-00444,IMP-2026-064,M3,Documentation review complete,3,Compliance,Importer 08,Sea freight,Team C,2026-06-27,2026-06-27,2026-06-24,2026-06-24,1,-3,1,0,0,0
+EVT-00432,IMP-2026-062,M5,Customs entry lodged,5,Brokerage,Importer 07,Air freight,Team A,2026-07-01,2026-07-01,,,0,-1,0,0,0,1
+EVT-00112,IMP-2026-016,M7,Container delivered,7,Operations,Importer 04,Sea freight,Team C,2026-04-08,2026-04-08,2026-04-20,2026-04-20,1,12,0,1,0,0
+EVT-00312,IMP-2026-045,M4,Duty and tax assessment,4,Finance,Importer 05,Sea freight,Team B,2026-05-31,2026-05-31,2026-05-29,2026-05-29,1,-2,1,0,0,0
+EVT-00283,IMP-2026-041,M3,Documentation review complete,3,Compliance,Importer 08,Air freight,Team C,2026-05-19,2026-05-19,2026-05-17,2026-05-17,1,-2,1,0,0,0
+EVT-00059,IMP-2026-009,M3,Documentation review complete,3,Compliance,Importer 12,Sea freight,Team A,2026-02-24,2026-02-24,2026-02-23,2026-02-23,1,-1,1,0,0,0
+EVT-00170,IMP-2026-025,M2,Pre-arrival documents received,2,Documentation,Importer 05,Air freight,Team B,2026-04-18,2026-04-18,2026-04-22,2026-04-22,1,4,0,1,0,0
+EVT-00348,IMP-2026-050,M5,Customs entry lodged,5,Brokerage,Importer 12,Sea freight,Team C,2026-06-08,2026-06-08,2026-06-08,2026-06-08,1,0,1,0,0,0
+EVT-00351,IMP-2026-051,M1,File opened,1,Operations,Importer 03,Air freight,Team B,2026-06-02,2026-06-02,2026-06-03,2026-06-03,1,1,0,1,0,0
+EVT-00385,IMP-2026-055,M7,Container delivered,7,Operations,Importer 08,Sea freight,Team B,2026-06-30,2026-06-30,2026-06-29,2026-06-29,1,-1,1,0,0,0
+EVT-00375,IMP-2026-054,M4,Duty and tax assessment,4,Finance,Importer 01,Sea freight,Team B,2026-06-14,2026-06-14,2026-06-15,2026-06-15,1,1,0,1,0,0
+EVT-00014,IMP-2026-002,M7,Container delivered,7,Operations,Importer 09,Sea freight,Team C,2026-02-07,2026-02-07,2026-02-04,2026-02-04,1,-3,1,0,0,0
+EVT-00128,IMP-2026-019,M2,Pre-arrival documents received,2,Documentation,Importer 04,Sea freight,Team A,2026-03-31,2026-03-31,2026-04-02,2026-04-02,1,2,0,1,0,0
+EVT-00335,IMP-2026-048,M6,Terminal release,6,Operations,Importer 04,Sea freight,Team B,2026-06-10,2026-06-10,2026-06-10,2026-06-10,1,0,1,0,0,0
+EVT-00148,IMP-2026-022,M1,File opened,1,Operations,Importer 12,Sea freight,Team B,2026-04-02,2026-04-02,2026-04-02,2026-04-02,1,0,1,0,0,0
+EVT-00266,IMP-2026-038,M7,Container delivered,7,Operations,Importer 08,Sea freight,Team B,2026-05-30,2026-05-30,2026-05-29,2026-05-29,1,-1,1,0,0,0
+EVT-00164,IMP-2026-024,M3,Documentation review complete,3,Compliance,Importer 09,Air freight,Team A,2026-04-20,2026-04-20,2026-04-18,2026-04-18,1,-2,1,0,0,0
+EVT-00281,IMP-2026-041,M1,File opened,1,Operations,Importer 08,Air freight,Team C,2026-05-12,2026-05-12,2026-05-10,2026-05-10,1,-2,1,0,0,0
+EVT-00361,IMP-2026-052,M4,Duty and tax assessment,4,Finance,Importer 01,Sea freight,Team A,2026-06-13,2026-06-13,2026-06-15,2026-06-15,1,2,0,1,0,0
+EVT-00043,IMP-2026-007,M1,File opened,1,Operations,Importer 06,Sea freight,Team C,2026-02-08,2026-02-08,2026-02-06,2026-02-06,1,-2,1,0,0,0
+EVT-00238,IMP-2026-034,M7,Container delivered,7,Operations,Importer 08,Sea freight,Team A,2026-05-23,2026-05-23,2026-05-25,2026-05-25,1,2,0,1,0,0
+EVT-00004,IMP-2026-001,M4,Duty and tax assessment,4,Finance,Importer 03,Sea freight,Team C,2026-01-25,2026-01-25,2026-01-26,2026-01-26,1,1,0,1,0,0
+EVT-00209,IMP-2026-030,M6,Terminal release,6,Operations,Importer 10,Air freight,Team B,2026-05-15,2026-05-15,2026-05-16,2026-05-16,1,1,0,1,0,0
+EVT-00203,IMP-2026-029,M7,Container delivered,7,Operations,Importer 02,Sea freight,Team A,2026-05-16,2026-05-16,2026-05-15,2026-05-15,1,-1,1,0,0,0
+EVT-00023,IMP-2026-004,M2,Pre-arrival documents received,2,Documentation,Importer 06,Sea freight,Team B,2026-02-02,2026-02-02,2026-01-30,2026-01-30,1,-3,1,0,0,0
+EVT-00350,IMP-2026-050,M7,Container delivered,7,Operations,Importer 12,Sea freight,Team C,2026-06-15,2026-06-15,2026-06-18,2026-06-18,1,3,0,1,0,0
+EVT-00162,IMP-2026-024,M1,File opened,1,Operations,Importer 09,Air freight,Team A,2026-04-13,2026-04-13,2026-04-09,2026-04-09,1,-4,1,0,0,0
+EVT-00029,IMP-2026-005,M1,File opened,1,Operations,Importer 09,Air freight,Team B,2026-02-02,2026-02-02,2026-02-05,2026-02-05,1,3,0,1,0,0
+EVT-00367,IMP-2026-053,M3,Documentation review complete,3,Compliance,Importer 05,Sea freight,Team C,2026-06-11,2026-06-11,2026-06-11,2026-06-11,1,0,1,0,0,0
+EVT-00072,IMP-2026-011,M2,Pre-arrival documents received,2,Documentation,Importer 10,Air freight,Team C,2026-02-27,2026-02-27,2026-02-28,2026-02-28,1,1,0,1,0,0
+EVT-00036,IMP-2026-006,M1,File opened,1,Operations,Importer 07,Sea freight,Team B,2026-02-08,2026-02-08,2026-02-07,2026-02-07,1,-1,1,0,0,0
+EVT-00194,IMP-2026-028,M5,Customs entry lodged,5,Brokerage,Importer 05,Sea freight,Team B,2026-05-07,2026-05-07,2026-05-05,2026-05-05,1,-2,1,0,0,0
+EVT-00306,IMP-2026-044,M5,Customs entry lodged,5,Brokerage,Importer 01,Sea freight,Team A,2026-06-01,2026-06-01,2026-06-02,2026-06-02,1,1,0,1,0,0
+EVT-00267,IMP-2026-039,M1,File opened,1,Operations,Importer 08,Air freight,Team A,2026-05-10,2026-05-10,2026-05-10,2026-05-10,1,0,1,0,0,0
+EVT-00123,IMP-2026-018,M4,Duty and tax assessment,4,Finance,Importer 01,Sea freight,Team B,2026-04-03,2026-04-03,2026-04-04,2026-04-04,1,1,0,1,0,0
+EVT-00189,IMP-2026-027,M7,Container delivered,7,Operations,Importer 12,Air freight,Team C,2026-05-11,2026-05-11,2026-05-12,2026-05-12,1,1,0,1,0,0
+EVT-00380,IMP-2026-055,M2,Pre-arrival documents received,2,Documentation,Importer 08,Sea freight,Team B,2026-06-14,2026-06-14,2026-06-16,2026-06-16,1,2,0,1,0,0
+EVT-00229,IMP-2026-033,M5,Customs entry lodged,5,Brokerage,Importer 07,Sea freight,Team B,2026-05-14,2026-05-14,2026-05-12,2026-05-12,1,-2,1,0,0,0
+EVT-00377,IMP-2026-054,M6,Terminal release,6,Operations,Importer 01,Sea freight,Team B,2026-06-21,2026-06-21,2026-06-22,2026-06-22,1,1,0,1,0,0
+EVT-00181,IMP-2026-026,M6,Terminal release,6,Operations,Importer 07,Sea freight,Team C,2026-05-05,2026-05-05,2026-05-06,2026-05-06,1,1,0,1,0,0
+EVT-00333,IMP-2026-048,M4,Duty and tax assessment,4,Finance,Importer 04,Sea freight,Team B,2026-06-03,2026-06-03,2026-06-04,2026-06-04,1,1,0,1,0,0
+EVT-00425,IMP-2026-061,M5,Customs entry lodged,5,Brokerage,Importer 09,Air freight,Team B,2026-06-30,2026-06-30,,,0,0,0,0,0,1
+EVT-00320,IMP-2026-046,M5,Customs entry lodged,5,Brokerage,Importer 08,Sea freight,Team A,2026-06-05,2026-06-05,2026-06-07,2026-06-07,1,2,0,1,0,0
+EVT-00265,IMP-2026-038,M6,Terminal release,6,Operations,Importer 08,Sea freight,Team B,2026-05-27,2026-05-27,2026-05-29,2026-05-29,1,2,0,1,0,0
+EVT-00186,IMP-2026-027,M4,Duty and tax assessment,4,Finance,Importer 12,Air freight,Team C,2026-05-01,2026-05-01,2026-04-29,2026-04-29,1,-2,1,0,0,0
+EVT-00382,IMP-2026-055,M4,Duty and tax assessment,4,Finance,Importer 08,Sea freight,Team B,2026-06-20,2026-06-20,2026-06-19,2026-06-19,1,-1,1,0,0,0
+EVT-00241,IMP-2026-035,M3,Documentation review complete,3,Compliance,Importer 02,Sea freight,Team C,2026-05-11,2026-05-11,2026-05-10,2026-05-10,1,-1,1,0,0,0
+EVT-00356,IMP-2026-051,M6,Terminal release,6,Operations,Importer 03,Air freight,Team B,2026-06-19,2026-06-19,2026-06-16,2026-06-16,1,-3,1,0,0,0
+EVT-00436,IMP-2026-063,M2,Pre-arrival documents received,2,Documentation,Importer 03,Sea freight,Team A,2026-06-24,2026-06-24,2026-06-24,2026-06-24,1,0,1,0,0,0
+EVT-00165,IMP-2026-024,M4,Duty and tax assessment,4,Finance,Importer 09,Air freight,Team A,2026-04-23,2026-04-23,2026-04-25,2026-04-25,1,2,0,1,0,0
+EVT-00347,IMP-2026-050,M4,Duty and tax assessment,4,Finance,Importer 12,Sea freight,Team C,2026-06-05,2026-06-05,2026-06-08,2026-06-08,1,3,0,1,0,0
+EVT-00285,IMP-2026-041,M5,Customs entry lodged,5,Brokerage,Importer 08,Air freight,Team C,2026-05-25,2026-05-25,2026-05-24,2026-05-24,1,-1,1,0,0,0
+EVT-00441,IMP-2026-063,M7,Container delivered,7,Operations,Importer 03,Sea freight,Team A,2026-07-10,2026-07-10,,,0,-10,0,0,0,1
+EVT-00430,IMP-2026-062,M3,Documentation review complete,3,Compliance,Importer 07,Air freight,Team A,2026-06-25,2026-06-25,2026-06-22,2026-06-22,1,-3,1,0,0,0
+EVT-00219,IMP-2026-032,M2,Pre-arrival documents received,2,Documentation,Importer 04,Air freight,Team C,2026-05-04,2026-05-04,2026-05-02,2026-05-02,1,-2,1,0,0,0
+EVT-00027,IMP-2026-004,M6,Terminal release,6,Operations,Importer 06,Sea freight,Team B,2026-02-15,2026-02-15,2026-02-18,2026-02-18,1,3,0,1,0,0
+EVT-00300,IMP-2026-043,M6,Terminal release,6,Operations,Importer 06,Sea freight,Team B,2026-05-31,2026-05-31,2026-06-02,2026-06-02,1,2,0,1,0,0
+EVT-00155,IMP-2026-023,M1,File opened,1,Operations,Importer 01,Sea freight,Team C,2026-04-05,2026-04-05,2026-04-04,2026-04-04,1,-1,1,0,0,0
+EVT-00353,IMP-2026-051,M3,Documentation review complete,3,Compliance,Importer 03,Air freight,Team B,2026-06-09,2026-06-09,2026-06-06,2026-06-06,1,-3,1,0,0,0
+EVT-00287,IMP-2026-041,M7,Container delivered,7,Operations,Importer 08,Air freight,Team C,2026-06-01,2026-06-01,2026-05-30,2026-05-30,1,-2,1,0,0,0
+EVT-00124,IMP-2026-018,M5,Customs entry lodged,5,Brokerage,Importer 01,Sea freight,Team B,2026-04-06,2026-04-06,2026-04-05,2026-04-05,1,-1,1,0,0,0
+EVT-00223,IMP-2026-032,M6,Terminal release,6,Operations,Importer 04,Air freight,Team C,2026-05-17,2026-05-17,2026-05-20,2026-05-20,1,3,0,1,0,0
+EVT-00311,IMP-2026-045,M3,Documentation review complete,3,Compliance,Importer 05,Sea freight,Team B,2026-05-28,2026-05-28,2026-05-26,2026-05-26,1,-2,1,0,0,0
+EVT-00397,IMP-2026-057,M5,Customs entry lodged,5,Brokerage,Importer 04,Sea freight,Team C,2026-06-24,2026-06-24,2026-06-24,2026-06-24,1,0,1,0,0,0
+EVT-00087,IMP-2026-013,M3,Documentation review complete,3,Compliance,Importer 06,Air freight,Team B,2026-03-11,2026-03-11,2026-03-12,2026-03-12,1,1,0,1,0,0
+EVT-00057,IMP-2026-009,M1,File opened,1,Operations,Importer 12,Sea freight,Team A,2026-02-17,2026-02-17,2026-02-16,2026-02-16,1,-1,1,0,0,0
+EVT-00418,IMP-2026-060,M5,Customs entry lodged,5,Brokerage,Importer 11,Sea freight,Team C,2026-06-28,2026-06-28,2026-06-27,2026-06-27,1,-1,1,0,0,0
+EVT-00262,IMP-2026-038,M3,Documentation review complete,3,Compliance,Importer 08,Sea freight,Team B,2026-05-17,2026-05-17,2026-05-17,2026-05-17,1,0,1,0,0,0
+EVT-00371,IMP-2026-053,M7,Container delivered,7,Operations,Importer 05,Sea freight,Team C,2026-06-24,2026-06-24,2026-06-20,2026-06-20,1,-4,1,0,0,0
+EVT-00115,IMP-2026-017,M3,Documentation review complete,3,Compliance,Importer 03,Sea freight,Team A,2026-03-30,2026-03-30,2026-04-12,2026-04-12,1,13,0,1,0,0
+EVT-00446,IMP-2026-064,M5,Customs entry lodged,5,Brokerage,Importer 08,Sea freight,Team C,2026-07-03,2026-07-03,,,0,-3,0,0,0,1
+EVT-00047,IMP-2026-007,M5,Customs entry lodged,5,Brokerage,Importer 06,Sea freight,Team C,2026-02-21,2026-02-21,2026-02-21,2026-02-21,1,0,1,0,0,0
+EVT-00275,IMP-2026-040,M2,Pre-arrival documents received,2,Documentation,Importer 12,Sea freight,Team B,2026-05-15,2026-05-15,2026-05-18,2026-05-18,1,3,0,1,0,0
+EVT-00078,IMP-2026-012,M1,File opened,1,Operations,Importer 03,Air freight,Team A,2026-02-28,2026-02-28,2026-03-01,2026-03-01,1,1,0,1,0,0
+EVT-00214,IMP-2026-031,M4,Duty and tax assessment,4,Finance,Importer 11,Air freight,Team B,2026-05-08,2026-05-08,2026-05-06,2026-05-06,1,-2,1,0,0,0
+EVT-00167,IMP-2026-024,M6,Terminal release,6,Operations,Importer 09,Air freight,Team A,2026-04-30,2026-04-30,2026-05-01,2026-05-01,1,1,0,1,0,0
+EVT-00237,IMP-2026-034,M6,Terminal release,6,Operations,Importer 08,Sea freight,Team A,2026-05-20,2026-05-20,2026-05-19,2026-05-19,1,-1,1,0,0,0
+EVT-00103,IMP-2026-015,M5,Customs entry lodged,5,Brokerage,Importer 04,Air freight,Team A,2026-03-31,2026-03-31,2026-04-01,2026-04-01,1,1,0,1,0,0
+EVT-00419,IMP-2026-060,M6,Terminal release,6,Operations,Importer 11,Sea freight,Team C,2026-07-02,2026-07-02,2026-06-29,2026-06-29,1,-3,1,0,0,0
+EVT-00381,IMP-2026-055,M3,Documentation review complete,3,Compliance,Importer 08,Sea freight,Team B,2026-06-17,2026-06-17,2026-06-16,2026-06-16,1,-1,1,0,0,0
+EVT-00149,IMP-2026-022,M2,Pre-arrival documents received,2,Documentation,Importer 12,Sea freight,Team B,2026-04-06,2026-04-06,2026-04-05,2026-04-05,1,-1,1,0,0,0
+EVT-00428,IMP-2026-062,M1,File opened,1,Operations,Importer 07,Air freight,Team A,2026-06-18,2026-06-18,2026-06-15,2026-06-15,1,-3,1,0,0,0
+EVT-00095,IMP-2026-014,M4,Duty and tax assessment,4,Finance,Importer 08,Sea freight,Team C,2026-03-26,2026-03-26,2026-03-23,2026-03-23,1,-3,1,0,0,0
+EVT-00205,IMP-2026-030,M2,Pre-arrival documents received,2,Documentation,Importer 10,Air freight,Team B,2026-05-02,2026-05-02,2026-04-30,2026-04-30,1,-2,1,0,0,0
+EVT-00316,IMP-2026-046,M1,File opened,1,Operations,Importer 08,Sea freight,Team A,2026-05-23,2026-05-23,2026-05-24,2026-05-24,1,1,0,1,0,0
+EVT-00179,IMP-2026-026,M4,Duty and tax assessment,4,Finance,Importer 07,Sea freight,Team C,2026-04-28,2026-04-28,2026-05-01,2026-05-01,1,3,0,1,0,0
+EVT-00121,IMP-2026-018,M2,Pre-arrival documents received,2,Documentation,Importer 01,Sea freight,Team B,2026-03-28,2026-03-28,2026-03-25,2026-03-25,1,-3,1,0,0,0
+EVT-00129,IMP-2026-019,M3,Documentation review complete,3,Compliance,Importer 04,Sea freight,Team A,2026-04-03,2026-04-03,2026-04-04,2026-04-04,1,1,0,1,0,0
+EVT-00091,IMP-2026-013,M7,Container delivered,7,Operations,Importer 06,Air freight,Team B,2026-03-24,2026-03-24,2026-03-24,2026-03-24,1,0,1,0,0,0
+EVT-00427,IMP-2026-061,M7,Container delivered,7,Operations,Importer 09,Air freight,Team B,2026-07-07,2026-07-07,,,0,-7,0,0,0,1
+EVT-00302,IMP-2026-044,M1,File opened,1,Operations,Importer 01,Sea freight,Team A,2026-05-19,2026-05-19,2026-05-20,2026-05-20,1,1,0,1,0,0
+EVT-00168,IMP-2026-024,M7,Container delivered,7,Operations,Importer 09,Air freight,Team A,2026-05-03,2026-05-03,2026-05-01,2026-05-01,1,-2,1,0,0,0
+EVT-00423,IMP-2026-061,M3,Documentation review complete,3,Compliance,Importer 09,Air freight,Team B,2026-06-24,2026-06-24,2026-06-23,2026-06-23,1,-1,1,0,0,0
+EVT-00340,IMP-2026-049,M4,Duty and tax assessment,4,Finance,Importer 02,Sea freight,Team B,2026-06-04,2026-06-04,2026-05-31,2026-05-31,1,-4,1,0,0,0
+EVT-00099,IMP-2026-015,M1,File opened,1,Operations,Importer 04,Air freight,Team A,2026-03-18,2026-03-18,2026-03-17,2026-03-17,1,-1,1,0,0,0
+EVT-00421,IMP-2026-061,M1,File opened,1,Operations,Importer 09,Air freight,Team B,2026-06-17,2026-06-17,2026-06-14,2026-06-14,1,-3,1,0,0,0
+EVT-00178,IMP-2026-026,M3,Documentation review complete,3,Compliance,Importer 07,Sea freight,Team C,2026-04-25,2026-04-25,2026-04-21,2026-04-21,1,-4,1,0,0,0
+EVT-00131,IMP-2026-019,M5,Customs entry lodged,5,Brokerage,Importer 04,Sea freight,Team A,2026-04-09,2026-04-09,2026-04-09,2026-04-09,1,0,1,0,0,0
+EVT-00120,IMP-2026-018,M1,File opened,1,Operations,Importer 01,Sea freight,Team B,2026-03-24,2026-03-24,2026-03-19,2026-03-19,1,-5,1,0,0,0
+EVT-00005,IMP-2026-001,M5,Customs entry lodged,5,Brokerage,Importer 03,Sea freight,Team C,2026-01-28,2026-01-28,2026-01-27,2026-01-27,1,-1,1,0,0,0
+EVT-00058,IMP-2026-009,M2,Pre-arrival documents received,2,Documentation,Importer 12,Sea freight,Team A,2026-02-21,2026-02-21,2026-02-22,2026-02-22,1,1,0,1,0,0
+EVT-00286,IMP-2026-041,M6,Terminal release,6,Operations,Importer 08,Air freight,Team C,2026-05-29,2026-05-29,2026-05-24,2026-05-24,1,-5,1,0,0,0
+EVT-00090,IMP-2026-013,M6,Terminal release,6,Operations,Importer 06,Air freight,Team B,2026-03-21,2026-03-21,2026-03-22,2026-03-22,1,1,0,1,0,0
+EVT-00172,IMP-2026-025,M4,Duty and tax assessment,4,Finance,Importer 05,Air freight,Team B,2026-04-24,2026-04-24,2026-04-23,2026-04-23,1,-1,1,0,0,0
+EVT-00033,IMP-2026-005,M5,Customs entry lodged,5,Brokerage,Importer 09,Air freight,Team B,2026-02-15,2026-02-15,2026-02-11,2026-02-11,1,-4,1,0,0,0
+EVT-00225,IMP-2026-033,M1,File opened,1,Operations,Importer 07,Sea freight,Team B,2026-05-01,2026-05-01,2026-05-02,2026-05-02,1,1,0,1,0,0
+EVT-00138,IMP-2026-020,M5,Customs entry lodged,5,Brokerage,Importer 03,Air freight,Team A,2026-04-09,2026-04-09,2026-04-10,2026-04-10,1,1,0,1,0,0
+EVT-00407,IMP-2026-059,M1,File opened,1,Operations,Importer 09,Sea freight,Team A,2026-06-12,2026-06-12,2026-06-07,2026-06-07,1,-5,1,0,0,0
+EVT-00389,IMP-2026-056,M4,Duty and tax assessment,4,Finance,Importer 02,Air freight,Team A,2026-06-20,2026-06-20,2026-06-20,2026-06-20,1,0,1,0,0,0
+EVT-00002,IMP-2026-001,M2,Pre-arrival documents received,2,Documentation,Importer 03,Sea freight,Team C,2026-01-19,2026-01-19,2026-01-17,2026-01-17,1,-2,1,0,0,0
+EVT-00395,IMP-2026-057,M3,Documentation review complete,3,Compliance,Importer 04,Sea freight,Team C,2026-06-18,2026-06-18,2026-06-17,2026-06-17,1,-1,1,0,0,0
+EVT-00042,IMP-2026-006,M7,Container delivered,7,Operations,Importer 07,Sea freight,Team B,2026-02-28,2026-02-28,2026-02-28,2026-02-28,1,0,1,0,0,0
+EVT-00141,IMP-2026-021,M1,File opened,1,Operations,Importer 08,Sea freight,Team A,2026-03-28,2026-03-28,2026-03-31,2026-03-31,1,3,0,1,0,0
+EVT-00074,IMP-2026-011,M4,Duty and tax assessment,4,Finance,Importer 10,Air freight,Team C,2026-03-05,2026-03-05,2026-03-05,2026-03-05,1,0,1,0,0,0
+EVT-00183,IMP-2026-027,M1,File opened,1,Operations,Importer 12,Air freight,Team C,2026-04-21,2026-04-21,2026-04-21,2026-04-21,1,0,1,0,0,0
+EVT-00013,IMP-2026-002,M6,Terminal release,6,Operations,Importer 09,Sea freight,Team C,2026-02-04,2026-02-04,2026-02-04,2026-02-04,1,0,1,0,0,0
+EVT-00386,IMP-2026-056,M1,File opened,1,Operations,Importer 02,Air freight,Team A,2026-06-10,2026-06-10,2026-06-09,2026-06-09,1,-1,1,0,0,0
+EVT-00066,IMP-2026-010,M3,Documentation review complete,3,Compliance,Importer 03,Sea freight,Team C,2026-02-25,2026-02-25,2026-02-22,2026-02-22,1,-3,1,0,0,0
+EVT-00447,IMP-2026-064,M6,Terminal release,6,Operations,Importer 08,Sea freight,Team C,2026-07-07,2026-07-07,,,0,-7,0,0,0,1
+EVT-00358,IMP-2026-052,M1,File opened,1,Operations,Importer 01,Sea freight,Team A,2026-06-03,2026-06-03,2026-06-02,2026-06-02,1,-1,1,0,0,0
+EVT-00399,IMP-2026-057,M7,Container delivered,7,Operations,Importer 04,Sea freight,Team C,2026-07-01,2026-07-01,2026-06-30,2026-06-30,1,-1,1,0,0,0
+EVT-00323,IMP-2026-047,M1,File opened,1,Operations,Importer 09,Sea freight,Team C,2026-05-24,2026-05-24,2026-05-24,2026-05-24,1,0,1,0,0,0
+EVT-00201,IMP-2026-029,M5,Customs entry lodged,5,Brokerage,Importer 02,Sea freight,Team A,2026-05-09,2026-05-09,2026-05-08,2026-05-08,1,-1,1,0,0,0
+EVT-00083,IMP-2026-012,M6,Terminal release,6,Operations,Importer 03,Air freight,Team A,2026-03-17,2026-03-17,2026-03-16,2026-03-16,1,-1,1,0,0,0
+EVT-00016,IMP-2026-003,M2,Pre-arrival documents received,2,Documentation,Importer 04,Sea freight,Team B,2026-01-31,2026-01-31,2026-02-02,2026-02-02,1,2,0,1,0,0
+EVT-00416,IMP-2026-060,M3,Documentation review complete,3,Compliance,Importer 11,Sea freight,Team C,2026-06-22,2026-06-22,2026-06-24,2026-06-24,1,2,0,1,0,0
+EVT-00343,IMP-2026-049,M7,Container delivered,7,Operations,Importer 02,Sea freight,Team B,2026-06-14,2026-06-14,2026-06-11,2026-06-11,1,-3,1,0,0,0
+EVT-00037,IMP-2026-006,M2,Pre-arrival documents received,2,Documentation,Importer 07,Sea freight,Team B,2026-02-12,2026-02-12,2026-02-10,2026-02-10,1,-2,1,0,0,0
+EVT-00293,IMP-2026-042,M6,Terminal release,6,Operations,Importer 09,Sea freight,Team B,2026-05-31,2026-05-31,2026-06-02,2026-06-02,1,2,0,1,0,0
+EVT-00391,IMP-2026-056,M6,Terminal release,6,Operations,Importer 02,Air freight,Team A,2026-06-27,2026-06-27,2026-06-29,2026-06-29,1,2,0,1,0,0
+EVT-00175,IMP-2026-025,M7,Container delivered,7,Operations,Importer 05,Air freight,Team B,2026-05-04,2026-05-04,2026-05-03,2026-05-03,1,-1,1,0,0,0
+EVT-00354,IMP-2026-051,M4,Duty and tax assessment,4,Finance,Importer 03,Air freight,Team B,2026-06-12,2026-06-12,2026-06-08,2026-06-08,1,-4,1,0,0,0
+EVT-00317,IMP-2026-046,M2,Pre-arrival documents received,2,Documentation,Importer 08,Sea freight,Team A,2026-05-27,2026-05-27,2026-05-30,2026-05-30,1,3,0,1,0,0
+EVT-00414,IMP-2026-060,M1,File opened,1,Operations,Importer 11,Sea freight,Team C,2026-06-15,2026-06-15,2026-06-14,2026-06-14,1,-1,1,0,0,0
+EVT-00352,IMP-2026-051,M2,Pre-arrival documents received,2,Documentation,Importer 03,Air freight,Team B,2026-06-06,2026-06-06,2026-06-06,2026-06-06,1,0,1,0,0,0
+EVT-00438,IMP-2026-063,M4,Duty and tax assessment,4,Finance,Importer 03,Sea freight,Team A,2026-06-30,2026-06-30,,,0,0,0,0,0,1
+EVT-00158,IMP-2026-023,M4,Duty and tax assessment,4,Finance,Importer 01,Sea freight,Team C,2026-04-15,2026-04-15,2026-04-14,2026-04-14,1,-1,1,0,0,0
+EVT-00153,IMP-2026-022,M6,Terminal release,6,Operations,Importer 12,Sea freight,Team B,2026-04-19,2026-04-19,2026-04-27,2026-04-27,1,8,0,1,0,0
+EVT-00132,IMP-2026-019,M6,Terminal release,6,Operations,Importer 04,Sea freight,Team A,2026-04-13,2026-04-13,2026-04-13,2026-04-13,1,0,1,0,0,0
+EVT-00136,IMP-2026-020,M3,Documentation review complete,3,Compliance,Importer 03,Air freight,Team A,2026-04-03,2026-04-03,2026-04-03,2026-04-03,1,0,1,0,0,0
+EVT-00304,IMP-2026-044,M3,Documentation review complete,3,Compliance,Importer 01,Sea freight,Team A,2026-05-26,2026-05-26,2026-05-26,2026-05-26,1,0,1,0,0,0
+EVT-00310,IMP-2026-045,M2,Pre-arrival documents received,2,Documentation,Importer 05,Sea freight,Team B,2026-05-25,2026-05-25,2026-05-23,2026-05-23,1,-2,1,0,0,0
+EVT-00159,IMP-2026-023,M5,Customs entry lodged,5,Brokerage,Importer 01,Sea freight,Team C,2026-04-18,2026-04-18,2026-04-17,2026-04-17,1,-1,1,0,0,0
+EVT-00127,IMP-2026-019,M1,File opened,1,Operations,Importer 04,Sea freight,Team A,2026-03-27,2026-03-27,2026-03-26,2026-03-26,1,-1,1,0,0,0
+EVT-00373,IMP-2026-054,M2,Pre-arrival documents received,2,Documentation,Importer 01,Sea freight,Team B,2026-06-08,2026-06-08,2026-06-08,2026-06-08,1,0,1,0,0,0
+EVT-00376,IMP-2026-054,M5,Customs entry lodged,5,Brokerage,Importer 01,Sea freight,Team B,2026-06-17,2026-06-17,2026-06-19,2026-06-19,1,2,0,1,0,0
+EVT-00080,IMP-2026-012,M3,Documentation review complete,3,Compliance,Importer 03,Air freight,Team A,2026-03-07,2026-03-07,2026-03-07,2026-03-07,1,0,1,0,0,0
+EVT-00396,IMP-2026-057,M4,Duty and tax assessment,4,Finance,Importer 04,Sea freight,Team C,2026-06-21,2026-06-21,2026-06-22,2026-06-22,1,1,0,1,0,0
+EVT-00197,IMP-2026-029,M1,File opened,1,Operations,Importer 02,Sea freight,Team A,2026-04-26,2026-04-26,2026-04-25,2026-04-25,1,-1,1,0,0,0
+EVT-00415,IMP-2026-060,M2,Pre-arrival documents received,2,Documentation,Importer 11,Sea freight,Team C,2026-06-19,2026-06-19,2026-06-17,2026-06-17,1,-2,1,0,0,0
+EVT-00217,IMP-2026-031,M7,Container delivered,7,Operations,Importer 11,Air freight,Team B,2026-05-18,2026-05-18,2026-05-16,2026-05-16,1,-2,1,0,0,0
+EVT-00402,IMP-2026-058,M3,Documentation review complete,3,Compliance,Importer 05,Air freight,Team C,2026-06-18,2026-06-18,2026-06-21,2026-06-21,1,3,0,1,0,0
+EVT-00244,IMP-2026-035,M6,Terminal release,6,Operations,Importer 02,Sea freight,Team C,2026-05-21,2026-05-21,2026-05-23,2026-05-23,1,2,0,1,0,0
+EVT-00051,IMP-2026-008,M2,Pre-arrival documents received,2,Documentation,Importer 05,Sea freight,Team C,2026-02-17,2026-02-17,2026-02-26,2026-02-26,1,9,0,1,0,0
+EVT-00338,IMP-2026-049,M2,Pre-arrival documents received,2,Documentation,Importer 02,Sea freight,Team B,2026-05-29,2026-05-29,2026-05-27,2026-05-27,1,-2,1,0,0,0
+EVT-00271,IMP-2026-039,M5,Customs entry lodged,5,Brokerage,Importer 08,Air freight,Team A,2026-05-23,2026-05-23,2026-06-04,2026-06-04,1,12,0,1,0,0
+EVT-00442,IMP-2026-064,M1,File opened,1,Operations,Importer 08,Sea freight,Team C,2026-06-20,2026-06-20,2026-06-19,2026-06-19,1,-1,1,0,0,0
+EVT-00246,IMP-2026-036,M1,File opened,1,Operations,Importer 01,Air freight,Team A,2026-05-06,2026-05-06,2026-05-04,2026-05-04,1,-2,1,0,0,0
+EVT-00308,IMP-2026-044,M7,Container delivered,7,Operations,Importer 01,Sea freight,Team A,2026-06-08,2026-06-08,2026-06-09,2026-06-09,1,1,0,1,0,0
+EVT-00332,IMP-2026-048,M3,Documentation review complete,3,Compliance,Importer 04,Sea freight,Team B,2026-05-31,2026-05-31,2026-06-02,2026-06-02,1,2,0,1,0,0
+EVT-00272,IMP-2026-039,M6,Terminal release,6,Operations,Importer 08,Air freight,Team A,2026-05-27,2026-05-27,2026-06-04,2026-06-04,1,8,0,1,0,0
+EVT-00269,IMP-2026-039,M3,Documentation review complete,3,Compliance,Importer 08,Air freight,Team A,2026-05-17,2026-05-17,2026-05-24,2026-05-24,1,7,0,1,0,0
+EVT-00044,IMP-2026-007,M2,Pre-arrival documents received,2,Documentation,Importer 06,Sea freight,Team C,2026-02-12,2026-02-12,2026-02-14,2026-02-14,1,2,0,1,0,0
+EVT-00251,IMP-2026-036,M6,Terminal release,6,Operations,Importer 01,Air freight,Team A,2026-05-23,2026-05-23,2026-05-23,2026-05-23,1,0,1,0,0,0
+EVT-00255,IMP-2026-037,M3,Documentation review complete,3,Compliance,Importer 01,Air freight,Team B,2026-05-14,2026-05-14,2026-05-11,2026-05-11,1,-3,1,0,0,0
+EVT-00344,IMP-2026-050,M1,File opened,1,Operations,Importer 12,Sea freight,Team C,2026-05-26,2026-05-26,2026-05-29,2026-05-29,1,3,0,1,0,0
+EVT-00031,IMP-2026-005,M3,Documentation review complete,3,Compliance,Importer 09,Air freight,Team B,2026-02-09,2026-02-09,2026-02-08,2026-02-08,1,-1,1,0,0,0
+EVT-00305,IMP-2026-044,M4,Duty and tax assessment,4,Finance,Importer 01,Sea freight,Team A,2026-05-29,2026-05-29,2026-05-30,2026-05-30,1,1,0,1,0,0
+EVT-00364,IMP-2026-052,M7,Container delivered,7,Operations,Importer 01,Sea freight,Team A,2026-06-23,2026-06-23,,,0,7,0,0,1,0
+EVT-00408,IMP-2026-059,M2,Pre-arrival documents received,2,Documentation,Importer 09,Sea freight,Team A,2026-06-16,2026-06-16,2026-06-14,2026-06-14,1,-2,1,0,0,0
+EVT-00252,IMP-2026-036,M7,Container delivered,7,Operations,Importer 01,Air freight,Team A,2026-05-26,2026-05-26,2026-05-26,2026-05-26,1,0,1,0,0,0
+EVT-00439,IMP-2026-063,M5,Customs entry lodged,5,Brokerage,Importer 03,Sea freight,Team A,2026-07-03,2026-07-03,,,0,-3,0,0,0,1
+EVT-00125,IMP-2026-018,M6,Terminal release,6,Operations,Importer 01,Sea freight,Team B,2026-04-10,2026-04-10,2026-04-14,2026-04-14,1,4,0,1,0,0
+EVT-00204,IMP-2026-030,M1,File opened,1,Operations,Importer 10,Air freight,Team B,2026-04-28,2026-04-28,2026-04-30,2026-04-30,1,2,0,1,0,0
+EVT-00062,IMP-2026-009,M6,Terminal release,6,Operations,Importer 12,Sea freight,Team A,2026-03-06,2026-03-06,2026-03-05,2026-03-05,1,-1,1,0,0,0
+EVT-00161,IMP-2026-023,M7,Container delivered,7,Operations,Importer 01,Sea freight,Team C,2026-04-25,2026-04-25,2026-04-24,2026-04-24,1,-1,1,0,0,0
+EVT-00236,IMP-2026-034,M5,Customs entry lodged,5,Brokerage,Importer 08,Sea freight,Team A,2026-05-16,2026-05-16,2026-05-18,2026-05-18,1,2,0,1,0,0
+EVT-00040,IMP-2026-006,M5,Customs entry lodged,5,Brokerage,Importer 07,Sea freight,Team B,2026-02-21,2026-02-21,2026-02-23,2026-02-23,1,2,0,1,0,0
+EVT-00052,IMP-2026-008,M3,Documentation review complete,3,Compliance,Importer 05,Sea freight,Team C,2026-02-20,2026-02-20,2026-02-26,2026-02-26,1,6,0,1,0,0
+EVT-00318,IMP-2026-046,M3,Documentation review complete,3,Compliance,Importer 08,Sea freight,Team A,2026-05-30,2026-05-30,2026-05-30,2026-05-30,1,0,1,0,0,0
+EVT-00210,IMP-2026-030,M7,Container delivered,7,Operations,Importer 10,Air freight,Team B,2026-05-18,2026-05-18,2026-05-18,2026-05-18,1,0,1,0,0,0
+EVT-00187,IMP-2026-027,M5,Customs entry lodged,5,Brokerage,Importer 12,Air freight,Team C,2026-05-04,2026-05-04,2026-05-01,2026-05-01,1,-3,1,0,0,0
+EVT-00060,IMP-2026-009,M4,Duty and tax assessment,4,Finance,Importer 12,Sea freight,Team A,2026-02-27,2026-02-27,2026-02-28,2026-02-28,1,1,0,1,0,0
+EVT-00234,IMP-2026-034,M3,Documentation review complete,3,Compliance,Importer 08,Sea freight,Team A,2026-05-10,2026-05-10,2026-05-08,2026-05-08,1,-2,1,0,0,0
+EVT-00412,IMP-2026-059,M6,Terminal release,6,Operations,Importer 09,Sea freight,Team A,2026-06-29,2026-06-29,2026-06-29,2026-06-29,1,0,1,0,0,0
+EVT-00021,IMP-2026-003,M7,Container delivered,7,Operations,Importer 04,Sea freight,Team B,2026-02-16,2026-02-16,2026-02-15,2026-02-15,1,-1,1,0,0,0
+EVT-00277,IMP-2026-040,M4,Duty and tax assessment,4,Finance,Importer 12,Sea freight,Team B,2026-05-21,2026-05-21,2026-05-24,2026-05-24,1,3,0,1,0,0
+EVT-00135,IMP-2026-020,M2,Pre-arrival documents received,2,Documentation,Importer 03,Air freight,Team A,2026-03-31,2026-03-31,2026-04-01,2026-04-01,1,1,0,1,0,0
+EVT-00190,IMP-2026-028,M1,File opened,1,Operations,Importer 05,Sea freight,Team B,2026-04-24,2026-04-24,2026-04-27,2026-04-27,1,3,0,1,0,0
+EVT-00160,IMP-2026-023,M6,Terminal release,6,Operations,Importer 01,Sea freight,Team C,2026-04-22,2026-04-22,2026-04-22,2026-04-22,1,0,1,0,0,0
+EVT-00107,IMP-2026-016,M2,Pre-arrival documents received,2,Documentation,Importer 04,Sea freight,Team C,2026-03-23,2026-03-23,2026-03-22,2026-03-22,1,-1,1,0,0,0
+EVT-00365,IMP-2026-053,M1,File opened,1,Operations,Importer 05,Sea freight,Team C,2026-06-04,2026-06-04,2026-06-11,2026-06-11,1,7,0,1,0,0
+EVT-00403,IMP-2026-058,M4,Duty and tax assessment,4,Finance,Importer 05,Air freight,Team C,2026-06-21,2026-06-21,2026-06-23,2026-06-23,1,2,0,1,0,0
+EVT-00222,IMP-2026-032,M5,Customs entry lodged,5,Brokerage,Importer 04,Air freight,Team C,2026-05-13,2026-05-13,2026-05-17,2026-05-17,1,4,0,1,0,0
+EVT-00038,IMP-2026-006,M3,Documentation review complete,3,Compliance,Importer 07,Sea freight,Team B,2026-02-15,2026-02-15,2026-02-15,2026-02-15,1,0,1,0,0,0
+EVT-00151,IMP-2026-022,M4,Duty and tax assessment,4,Finance,Importer 12,Sea freight,Team B,2026-04-12,2026-04-12,2026-04-23,2026-04-23,1,11,0,1,0,0
+EVT-00294,IMP-2026-042,M7,Container delivered,7,Operations,Importer 09,Sea freight,Team B,2026-06-03,2026-06-03,2026-06-06,2026-06-06,1,3,0,1,0,0
+EVT-00324,IMP-2026-047,M2,Pre-arrival documents received,2,Documentation,Importer 09,Sea freight,Team C,2026-05-28,2026-05-28,2026-05-30,2026-05-30,1,2,0,1,0,0
+EVT-00098,IMP-2026-014,M7,Container delivered,7,Operations,Importer 08,Sea freight,Team C,2026-04-05,2026-04-05,2026-04-08,2026-04-08,1,3,0,1,0,0
+EVT-00137,IMP-2026-020,M4,Duty and tax assessment,4,Finance,Importer 03,Air freight,Team A,2026-04-06,2026-04-06,2026-04-04,2026-04-04,1,-2,1,0,0,0
+EVT-00270,IMP-2026-039,M4,Duty and tax assessment,4,Finance,Importer 08,Air freight,Team A,2026-05-20,2026-05-20,2026-06-02,2026-06-02,1,13,0,1,0,0
+EVT-00339,IMP-2026-049,M3,Documentation review complete,3,Compliance,Importer 02,Sea freight,Team B,2026-06-01,2026-06-01,2026-05-31,2026-05-31,1,-1,1,0,0,0
+EVT-00243,IMP-2026-035,M5,Customs entry lodged,5,Brokerage,Importer 02,Sea freight,Team C,2026-05-17,2026-05-17,2026-05-17,2026-05-17,1,0,1,0,0,0
+EVT-00297,IMP-2026-043,M3,Documentation review complete,3,Compliance,Importer 06,Sea freight,Team B,2026-05-21,2026-05-21,2026-05-20,2026-05-20,1,-1,1,0,0,0
+EVT-00079,IMP-2026-012,M2,Pre-arrival documents received,2,Documentation,Importer 03,Air freight,Team A,2026-03-04,2026-03-04,2026-03-05,2026-03-05,1,1,0,1,0,0
+EVT-00111,IMP-2026-016,M6,Terminal release,6,Operations,Importer 04,Sea freight,Team C,2026-04-05,2026-04-05,2026-04-05,2026-04-05,1,0,1,0,0,0
+EVT-00100,IMP-2026-015,M2,Pre-arrival documents received,2,Documentation,Importer 04,Air freight,Team A,2026-03-22,2026-03-22,2026-03-24,2026-03-24,1,2,0,1,0,0
+EVT-00220,IMP-2026-032,M3,Documentation review complete,3,Compliance,Importer 04,Air freight,Team C,2026-05-07,2026-05-07,2026-05-06,2026-05-06,1,-1,1,0,0,0
+EVT-00068,IMP-2026-010,M5,Customs entry lodged,5,Brokerage,Importer 03,Sea freight,Team C,2026-03-03,2026-03-03,2026-03-05,2026-03-05,1,2,0,1,0,0
+EVT-00003,IMP-2026-001,M3,Documentation review complete,3,Compliance,Importer 03,Sea freight,Team C,2026-01-22,2026-01-22,2026-01-22,2026-01-22,1,0,1,0,0,0
+EVT-00113,IMP-2026-017,M1,File opened,1,Operations,Importer 03,Sea freight,Team A,2026-03-23,2026-03-23,2026-03-25,2026-03-25,1,2,0,1,0,0
+EVT-00245,IMP-2026-035,M7,Container delivered,7,Operations,Importer 02,Sea freight,Team C,2026-05-24,2026-05-24,2026-05-25,2026-05-25,1,1,0,1,0,0
+EVT-00264,IMP-2026-038,M5,Customs entry lodged,5,Brokerage,Importer 08,Sea freight,Team B,2026-05-23,2026-05-23,2026-05-29,2026-05-29,1,6,0,1,0,0
+EVT-00420,IMP-2026-060,M7,Container delivered,7,Operations,Importer 11,Sea freight,Team C,2026-07-05,2026-07-05,,,0,-5,0,0,0,1
+EVT-00198,IMP-2026-029,M2,Pre-arrival documents received,2,Documentation,Importer 02,Sea freight,Team A,2026-04-30,2026-04-30,2026-04-29,2026-04-29,1,-1,1,0,0,0
+EVT-00328,IMP-2026-047,M6,Terminal release,6,Operations,Importer 09,Sea freight,Team C,2026-06-10,2026-06-10,2026-06-09,2026-06-09,1,-1,1,0,0,0
+EVT-00221,IMP-2026-032,M4,Duty and tax assessment,4,Finance,Importer 04,Air freight,Team C,2026-05-10,2026-05-10,2026-05-09,2026-05-09,1,-1,1,0,0,0
+EVT-00405,IMP-2026-058,M6,Terminal release,6,Operations,Importer 05,Air freight,Team C,2026-06-28,2026-06-28,2026-06-29,2026-06-29,1,1,0,1,0,0
+EVT-00259,IMP-2026-037,M7,Container delivered,7,Operations,Importer 01,Air freight,Team B,2026-05-27,2026-05-27,2026-06-02,2026-06-02,1,6,0,1,0,0
+EVT-00173,IMP-2026-025,M5,Customs entry lodged,5,Brokerage,Importer 05,Air freight,Team B,2026-04-27,2026-04-27,2026-04-29,2026-04-29,1,2,0,1,0,0
+EVT-00096,IMP-2026-014,M5,Customs entry lodged,5,Brokerage,Importer 08,Sea freight,Team C,2026-03-29,2026-03-29,2026-03-29,2026-03-29,1,0,1,0,0,0
+EVT-00206,IMP-2026-030,M3,Documentation review complete,3,Compliance,Importer 10,Air freight,Team B,2026-05-05,2026-05-05,2026-05-01,2026-05-01,1,-4,1,0,0,0
+EVT-00086,IMP-2026-013,M2,Pre-arrival documents received,2,Documentation,Importer 06,Air freight,Team B,2026-03-08,2026-03-08,2026-03-05,2026-03-05,1,-3,1,0,0,0
+EVT-00034,IMP-2026-005,M6,Terminal release,6,Operations,Importer 09,Air freight,Team B,2026-02-19,2026-02-19,2026-02-17,2026-02-17,1,-2,1,0,0,0
+EVT-00263,IMP-2026-038,M4,Duty and tax assessment,4,Finance,Importer 08,Sea freight,Team B,2026-05-20,2026-05-20,2026-05-20,2026-05-20,1,0,1,0,0,0
+EVT-00026,IMP-2026-004,M5,Customs entry lodged,5,Brokerage,Importer 06,Sea freight,Team B,2026-02-11,2026-02-11,2026-02-18,2026-02-18,1,7,0,1,0,0
+EVT-00050,IMP-2026-008,M1,File opened,1,Operations,Importer 05,Sea freight,Team C,2026-02-13,2026-02-13,2026-02-21,2026-02-21,1,8,0,1,0,0
+EVT-00268,IMP-2026-039,M2,Pre-arrival documents received,2,Documentation,Importer 08,Air freight,Team A,2026-05-14,2026-05-14,2026-05-15,2026-05-15,1,1,0,1,0,0
+EVT-00118,IMP-2026-017,M6,Terminal release,6,Operations,Importer 03,Sea freight,Team A,2026-04-09,2026-04-09,2026-04-25,2026-04-25,1,16,0,1,0,0
+EVT-00355,IMP-2026-051,M5,Customs entry lodged,5,Brokerage,Importer 03,Air freight,Team B,2026-06-15,2026-06-15,2026-06-14,2026-06-14,1,-1,1,0,0,0
+EVT-00313,IMP-2026-045,M5,Customs entry lodged,5,Brokerage,Importer 05,Sea freight,Team B,2026-06-03,2026-06-03,2026-05-31,2026-05-31,1,-3,1,0,0,0
+EVT-00247,IMP-2026-036,M2,Pre-arrival documents received,2,Documentation,Importer 01,Air freight,Team A,2026-05-10,2026-05-10,2026-05-09,2026-05-09,1,-1,1,0,0,0
+EVT-00126,IMP-2026-018,M7,Container delivered,7,Operations,Importer 01,Sea freight,Team B,2026-04-13,2026-04-13,2026-04-17,2026-04-17,1,4,0,1,0,0
+EVT-00076,IMP-2026-011,M6,Terminal release,6,Operations,Importer 10,Air freight,Team C,2026-03-12,2026-03-12,2026-03-13,2026-03-13,1,1,0,1,0,0
+EVT-00256,IMP-2026-037,M4,Duty and tax assessment,4,Finance,Importer 01,Air freight,Team B,2026-05-17,2026-05-17,2026-05-24,2026-05-24,1,7,0,1,0,0
+EVT-00230,IMP-2026-033,M6,Terminal release,6,Operations,Importer 07,Sea freight,Team B,2026-05-18,2026-05-18,2026-05-20,2026-05-20,1,2,0,1,0,0
+EVT-00429,IMP-2026-062,M2,Pre-arrival documents received,2,Documentation,Importer 07,Air freight,Team A,2026-06-22,2026-06-22,2026-06-19,2026-06-19,1,-3,1,0,0,0
+EVT-00337,IMP-2026-049,M1,File opened,1,Operations,Importer 02,Sea freight,Team B,2026-05-25,2026-05-25,2026-05-25,2026-05-25,1,0,1,0,0,0
+EVT-00145,IMP-2026-021,M5,Customs entry lodged,5,Brokerage,Importer 08,Sea freight,Team A,2026-04-10,2026-04-10,2026-04-11,2026-04-11,1,1,0,1,0,0
+EVT-00303,IMP-2026-044,M2,Pre-arrival documents received,2,Documentation,Importer 01,Sea freight,Team A,2026-05-23,2026-05-23,2026-05-20,2026-05-20,1,-3,1,0,0,0
+EVT-00202,IMP-2026-029,M6,Terminal release,6,Operations,Importer 02,Sea freight,Team A,2026-05-13,2026-05-13,2026-05-11,2026-05-11,1,-2,1,0,0,0
+EVT-00298,IMP-2026-043,M4,Duty and tax assessment,4,Finance,Importer 06,Sea freight,Team B,2026-05-24,2026-05-24,2026-05-23,2026-05-23,1,-1,1,0,0,0
+EVT-00370,IMP-2026-053,M6,Terminal release,6,Operations,Importer 05,Sea freight,Team C,2026-06-21,2026-06-21,2026-06-20,2026-06-20,1,-1,1,0,0,0
+EVT-00092,IMP-2026-014,M1,File opened,1,Operations,Importer 08,Sea freight,Team C,2026-03-16,2026-03-16,2026-03-15,2026-03-15,1,-1,1,0,0,0
+EVT-00434,IMP-2026-062,M7,Container delivered,7,Operations,Importer 07,Air freight,Team A,2026-07-08,2026-07-08,,,0,-8,0,0,0,1
+EVT-00104,IMP-2026-015,M6,Terminal release,6,Operations,Importer 04,Air freight,Team A,2026-04-04,2026-04-04,2026-04-12,2026-04-12,1,8,0,1,0,0
+EVT-00152,IMP-2026-022,M5,Customs entry lodged,5,Brokerage,Importer 12,Sea freight,Team B,2026-04-15,2026-04-15,2026-04-24,2026-04-24,1,9,0,1,0,0
+EVT-00056,IMP-2026-008,M7,Container delivered,7,Operations,Importer 05,Sea freight,Team C,2026-03-05,2026-03-05,2026-03-18,2026-03-18,1,13,0,1,0,0
+EVT-00307,IMP-2026-044,M6,Terminal release,6,Operations,Importer 01,Sea freight,Team A,2026-06-05,2026-06-05,2026-06-02,2026-06-02,1,-3,1,0,0,0
+EVT-00110,IMP-2026-016,M5,Customs entry lodged,5,Brokerage,Importer 04,Sea freight,Team C,2026-04-01,2026-04-01,2026-04-01,2026-04-01,1,0,1,0,0,0
+EVT-00075,IMP-2026-011,M5,Customs entry lodged,5,Brokerage,Importer 10,Air freight,Team C,2026-03-08,2026-03-08,2026-03-08,2026-03-08,1,0,1,0,0,0
+EVT-00177,IMP-2026-026,M2,Pre-arrival documents received,2,Documentation,Importer 07,Sea freight,Team C,2026-04-22,2026-04-22,2026-04-21,2026-04-21,1,-1,1,0,0,0
+EVT-00019,IMP-2026-003,M5,Customs entry lodged,5,Brokerage,Importer 04,Sea freight,Team B,2026-02-09,2026-02-09,2026-02-08,2026-02-08,1,-1,1,0,0,0
+EVT-00260,IMP-2026-038,M1,File opened,1,Operations,Importer 08,Sea freight,Team B,2026-05-10,2026-05-10,2026-05-14,2026-05-14,1,4,0,1,0,0
+EVT-00326,IMP-2026-047,M4,Duty and tax assessment,4,Finance,Importer 09,Sea freight,Team C,2026-06-03,2026-06-03,2026-05-31,2026-05-31,1,-3,1,0,0,0
+EVT-00232,IMP-2026-034,M1,File opened,1,Operations,Importer 08,Sea freight,Team A,2026-05-03,2026-05-03,2026-05-01,2026-05-01,1,-2,1,0,0,0
+EVT-00171,IMP-2026-025,M3,Documentation review complete,3,Compliance,Importer 05,Air freight,Team B,2026-04-21,2026-04-21,2026-04-23,2026-04-23,1,2,0,1,0,0
+EVT-00088,IMP-2026-013,M4,Duty and tax assessment,4,Finance,Importer 06,Air freight,Team B,2026-03-14,2026-03-14,2026-03-18,2026-03-18,1,4,0,1,0,0
+EVT-00055,IMP-2026-008,M6,Terminal release,6,Operations,Importer 05,Sea freight,Team C,2026-03-02,2026-03-02,2026-03-15,2026-03-15,1,13,0,1,0,0
+EVT-00188,IMP-2026-027,M6,Terminal release,6,Operations,Importer 12,Air freight,Team C,2026-05-08,2026-05-08,2026-05-06,2026-05-06,1,-2,1,0,0,0
+EVT-00349,IMP-2026-050,M6,Terminal release,6,Operations,Importer 12,Sea freight,Team C,2026-06-12,2026-06-12,2026-06-11,2026-06-11,1,-1,1,0,0,0
+EVT-00108,IMP-2026-016,M3,Documentation review complete,3,Compliance,Importer 04,Sea freight,Team C,2026-03-26,2026-03-26,2026-03-23,2026-03-23,1,-3,1,0,0,0
+EVT-00224,IMP-2026-032,M7,Container delivered,7,Operations,Importer 04,Air freight,Team C,2026-05-20,2026-05-20,2026-05-23,2026-05-23,1,3,0,1,0,0
+EVT-00077,IMP-2026-011,M7,Container delivered,7,Operations,Importer 10,Air freight,Team C,2026-03-15,2026-03-15,2026-03-15,2026-03-15,1,0,1,0,0,0
+EVT-00208,IMP-2026-030,M5,Customs entry lodged,5,Brokerage,Importer 10,Air freight,Team B,2026-05-11,2026-05-11,2026-05-11,2026-05-11,1,0,1,0,0,0
+EVT-00325,IMP-2026-047,M3,Documentation review complete,3,Compliance,Importer 09,Sea freight,Team C,2026-05-31,2026-05-31,2026-05-31,2026-05-31,1,0,1,0,0,0
+EVT-00334,IMP-2026-048,M5,Customs entry lodged,5,Brokerage,Importer 04,Sea freight,Team B,2026-06-06,2026-06-06,2026-06-04,2026-06-04,1,-2,1,0,0,0
+EVT-00289,IMP-2026-042,M2,Pre-arrival documents received,2,Documentation,Importer 09,Sea freight,Team B,2026-05-18,2026-05-18,2026-05-25,2026-05-25,1,7,0,1,0,0
+EVT-00443,IMP-2026-064,M2,Pre-arrival documents received,2,Documentation,Importer 08,Sea freight,Team C,2026-06-24,2026-06-24,2026-06-19,2026-06-19,1,-5,1,0,0,0
+EVT-00039,IMP-2026-006,M4,Duty and tax assessment,4,Finance,Importer 07,Sea freight,Team B,2026-02-18,2026-02-18,2026-02-18,2026-02-18,1,0,1,0,0,0
+EVT-00273,IMP-2026-039,M7,Container delivered,7,Operations,Importer 08,Air freight,Team A,2026-05-30,2026-05-30,2026-06-04,2026-06-04,1,5,0,1,0,0
+EVT-00440,IMP-2026-063,M6,Terminal release,6,Operations,Importer 03,Sea freight,Team A,2026-07-07,2026-07-07,,,0,-7,0,0,0,1
+EVT-00383,IMP-2026-055,M5,Customs entry lodged,5,Brokerage,Importer 08,Sea freight,Team B,2026-06-23,2026-06-23,2026-06-22,2026-06-22,1,-1,1,0,0,0
+EVT-00228,IMP-2026-033,M4,Duty and tax assessment,4,Finance,Importer 07,Sea freight,Team B,2026-05-11,2026-05-11,2026-05-08,2026-05-08,1,-3,1,0,0,0
+EVT-00212,IMP-2026-031,M2,Pre-arrival documents received,2,Documentation,Importer 11,Air freight,Team B,2026-05-02,2026-05-02,2026-05-02,2026-05-02,1,0,1,0,0,0
+EVT-00345,IMP-2026-050,M2,Pre-arrival documents received,2,Documentation,Importer 12,Sea freight,Team C,2026-05-30,2026-05-30,2026-06-01,2026-06-01,1,2,0,1,0,0
+EVT-00142,IMP-2026-021,M2,Pre-arrival documents received,2,Documentation,Importer 08,Sea freight,Team A,2026-04-01,2026-04-01,2026-03-31,2026-03-31,1,-1,1,0,0,0
+EVT-00363,IMP-2026-052,M6,Terminal release,6,Operations,Importer 01,Sea freight,Team A,2026-06-20,2026-06-20,2026-06-16,2026-06-16,1,-4,1,0,0,0
+EVT-00282,IMP-2026-041,M2,Pre-arrival documents received,2,Documentation,Importer 08,Air freight,Team C,2026-05-16,2026-05-16,2026-05-17,2026-05-17,1,1,0,1,0,0
+EVT-00007,IMP-2026-001,M7,Container delivered,7,Operations,Importer 03,Sea freight,Team C,2026-02-04,2026-02-04,2026-02-03,2026-02-03,1,-1,1,0,0,0
+EVT-00288,IMP-2026-042,M1,File opened,1,Operations,Importer 09,Sea freight,Team B,2026-05-14,2026-05-14,2026-05-16,2026-05-16,1,2,0,1,0,0
+EVT-00331,IMP-2026-048,M2,Pre-arrival documents received,2,Documentation,Importer 04,Sea freight,Team B,2026-05-28,2026-05-28,2026-05-28,2026-05-28,1,0,1,0,0,0
+EVT-00001,IMP-2026-001,M1,File opened,1,Operations,Importer 03,Sea freight,Team C,2026-01-15,2026-01-15,2026-01-17,2026-01-17,1,2,0,1,0,0
+EVT-00154,IMP-2026-022,M7,Container delivered,7,Operations,Importer 12,Sea freight,Team B,2026-04-22,2026-04-22,2026-04-27,2026-04-27,1,5,0,1,0,0
+EVT-00258,IMP-2026-037,M6,Terminal release,6,Operations,Importer 01,Air freight,Team B,2026-05-24,2026-05-24,2026-05-28,2026-05-28,1,4,0,1,0,0
+EVT-00378,IMP-2026-054,M7,Container delivered,7,Operations,Importer 01,Sea freight,Team B,2026-06-24,2026-06-24,2026-06-24,2026-06-24,1,0,1,0,0,0
+EVT-00073,IMP-2026-011,M3,Documentation review complete,3,Compliance,Importer 10,Air freight,Team C,2026-03-02,2026-03-02,2026-03-05,2026-03-05,1,3,0,1,0,0
+EVT-00330,IMP-2026-048,M1,File opened,1,Operations,Importer 04,Sea freight,Team B,2026-05-24,2026-05-24,2026-05-23,2026-05-23,1,-1,1,0,0,0
+EVT-00139,IMP-2026-020,M6,Terminal release,6,Operations,Importer 03,Air freight,Team A,2026-04-13,2026-04-13,2026-04-26,2026-04-26,1,13,0,1,0,0
+EVT-00401,IMP-2026-058,M2,Pre-arrival documents received,2,Documentation,Importer 05,Air freight,Team C,2026-06-15,2026-06-15,2026-06-16,2026-06-16,1,1,0,1,0,0
+EVT-00011,IMP-2026-002,M4,Duty and tax assessment,4,Finance,Importer 09,Sea freight,Team C,2026-01-28,2026-01-28,2026-01-28,2026-01-28,1,0,1,0,0,0
+EVT-00093,IMP-2026-014,M2,Pre-arrival documents received,2,Documentation,Importer 08,Sea freight,Team C,2026-03-20,2026-03-20,2026-03-22,2026-03-22,1,2,0,1,0,0
+EVT-00025,IMP-2026-004,M4,Duty and tax assessment,4,Finance,Importer 06,Sea freight,Team B,2026-02-08,2026-02-08,2026-02-18,2026-02-18,1,10,0,1,0,0
+EVT-00045,IMP-2026-007,M3,Documentation review complete,3,Compliance,Importer 06,Sea freight,Team C,2026-02-15,2026-02-15,2026-02-14,2026-02-14,1,-1,1,0,0,0
+EVT-00119,IMP-2026-017,M7,Container delivered,7,Operations,Importer 03,Sea freight,Team A,2026-04-12,2026-04-12,2026-04-25,2026-04-25,1,13,0,1,0,0
+EVT-00242,IMP-2026-035,M4,Duty and tax assessment,4,Finance,Importer 02,Sea freight,Team C,2026-05-14,2026-05-14,2026-05-14,2026-05-14,1,0,1,0,0,0
+EVT-00274,IMP-2026-040,M1,File opened,1,Operations,Importer 12,Sea freight,Team B,2026-05-11,2026-05-11,2026-05-07,2026-05-07,1,-4,1,0,0,0
+EVT-00329,IMP-2026-047,M7,Container delivered,7,Operations,Importer 09,Sea freight,Team C,2026-06-13,2026-06-13,2026-06-10,2026-06-10,1,-3,1,0,0,0
+EVT-00413,IMP-2026-059,M7,Container delivered,7,Operations,Importer 09,Sea freight,Team A,2026-07-02,2026-07-02,,,0,-2,0,0,0,1
+EVT-00296,IMP-2026-043,M2,Pre-arrival documents received,2,Documentation,Importer 06,Sea freight,Team B,2026-05-18,2026-05-18,2026-05-19,2026-05-19,1,1,0,1,0,0
+EVT-00233,IMP-2026-034,M2,Pre-arrival documents received,2,Documentation,Importer 08,Sea freight,Team A,2026-05-07,2026-05-07,2026-05-05,2026-05-05,1,-2,1,0,0,0
+EVT-00279,IMP-2026-040,M6,Terminal release,6,Operations,Importer 12,Sea freight,Team B,2026-05-28,2026-05-28,2026-05-27,2026-05-27,1,-1,1,0,0,0
+EVT-00409,IMP-2026-059,M3,Documentation review complete,3,Compliance,Importer 09,Sea freight,Team A,2026-06-19,2026-06-19,2026-06-20,2026-06-20,1,1,0,1,0,0
+EVT-00342,IMP-2026-049,M6,Terminal release,6,Operations,Importer 02,Sea freight,Team B,2026-06-11,2026-06-11,2026-06-10,2026-06-10,1,-1,1,0,0,0
+EVT-00410,IMP-2026-059,M4,Duty and tax assessment,4,Finance,Importer 09,Sea freight,Team A,2026-06-22,2026-06-22,2026-06-20,2026-06-20,1,-2,1,0,0,0
+EVT-00176,IMP-2026-026,M1,File opened,1,Operations,Importer 07,Sea freight,Team C,2026-04-18,2026-04-18,2026-04-18,2026-04-18,1,0,1,0,0,0
+EVT-00196,IMP-2026-028,M7,Container delivered,7,Operations,Importer 05,Sea freight,Team B,2026-05-14,2026-05-14,2026-05-15,2026-05-15,1,1,0,1,0,0
+EVT-00010,IMP-2026-002,M3,Documentation review complete,3,Compliance,Importer 09,Sea freight,Team C,2026-01-25,2026-01-25,2026-01-25,2026-01-25,1,0,1,0,0,0
+EVT-00020,IMP-2026-003,M6,Terminal release,6,Operations,Importer 04,Sea freight,Team B,2026-02-13,2026-02-13,2026-02-11,2026-02-11,1,-2,1,0,0,0
+EVT-00065,IMP-2026-010,M2,Pre-arrival documents received,2,Documentation,Importer 03,Sea freight,Team C,2026-02-22,2026-02-22,2026-02-22,2026-02-22,1,0,1,0,0,0
+EVT-00292,IMP-2026-042,M5,Customs entry lodged,5,Brokerage,Importer 09,Sea freight,Team B,2026-05-27,2026-05-27,2026-05-27,2026-05-27,1,0,1,0,0,0
+EVT-00143,IMP-2026-021,M3,Documentation review complete,3,Compliance,Importer 08,Sea freight,Team A,2026-04-04,2026-04-04,2026-04-04,2026-04-04,1,0,1,0,0,0
+EVT-00227,IMP-2026-033,M3,Documentation review complete,3,Compliance,Importer 07,Sea freight,Team B,2026-05-08,2026-05-08,2026-05-06,2026-05-06,1,-2,1,0,0,0
+EVT-00105,IMP-2026-015,M7,Container delivered,7,Operations,Importer 04,Air freight,Team A,2026-04-07,2026-04-07,2026-04-12,2026-04-12,1,5,0,1,0,0
+EVT-00012,IMP-2026-002,M5,Customs entry lodged,5,Brokerage,Importer 09,Sea freight,Team C,2026-01-31,2026-01-31,2026-01-31,2026-01-31,1,0,1,0,0,0
+EVT-00192,IMP-2026-028,M3,Documentation review complete,3,Compliance,Importer 05,Sea freight,Team B,2026-05-01,2026-05-01,2026-05-03,2026-05-03,1,2,0,1,0,0
+EVT-00417,IMP-2026-060,M4,Duty and tax assessment,4,Finance,Importer 11,Sea freight,Team C,2026-06-25,2026-06-25,2026-06-26,2026-06-26,1,1,0,1,0,0
+EVT-00431,IMP-2026-062,M4,Duty and tax assessment,4,Finance,Importer 07,Air freight,Team A,2026-06-28,2026-06-28,2026-06-28,2026-06-28,1,0,1,0,0,0
+EVT-00400,IMP-2026-058,M1,File opened,1,Operations,Importer 05,Air freight,Team C,2026-06-11,2026-06-11,2026-06-12,2026-06-12,1,1,0,1,0,0
+EVT-00184,IMP-2026-027,M2,Pre-arrival documents received,2,Documentation,Importer 12,Air freight,Team C,2026-04-25,2026-04-25,2026-04-21,2026-04-21,1,-4,1,0,0,0
+EVT-00248,IMP-2026-036,M3,Documentation review complete,3,Compliance,Importer 01,Air freight,Team A,2026-05-13,2026-05-13,2026-05-15,2026-05-15,1,2,0,1,0,0
+EVT-00071,IMP-2026-011,M1,File opened,1,Operations,Importer 10,Air freight,Team C,2026-02-23,2026-02-23,2026-02-25,2026-02-25,1,2,0,1,0,0
+EVT-00299,IMP-2026-043,M5,Customs entry lodged,5,Brokerage,Importer 06,Sea freight,Team B,2026-05-27,2026-05-27,2026-05-23,2026-05-23,1,-4,1,0,0,0
+EVT-00231,IMP-2026-033,M7,Container delivered,7,Operations,Importer 07,Sea freight,Team B,2026-05-21,2026-05-21,2026-05-20,2026-05-20,1,-1,1,0,0,0
+EVT-00166,IMP-2026-024,M5,Customs entry lodged,5,Brokerage,Importer 09,Air freight,Team A,2026-04-26,2026-04-26,2026-04-25,2026-04-25,1,-1,1,0,0,0
+EVT-00433,IMP-2026-062,M6,Terminal release,6,Operations,Importer 07,Air freight,Team A,2026-07-05,2026-07-05,,,0,-5,0,0,0,1
+EVT-00035,IMP-2026-005,M7,Container delivered,7,Operations,Importer 09,Air freight,Team B,2026-02-22,2026-02-22,2026-02-23,2026-02-23,1,1,0,1,0,0
+EVT-00199,IMP-2026-029,M3,Documentation review complete,3,Compliance,Importer 02,Sea freight,Team A,2026-05-03,2026-05-03,2026-05-03,2026-05-03,1,0,1,0,0,0
+EVT-00278,IMP-2026-040,M5,Customs entry lodged,5,Brokerage,Importer 12,Sea freight,Team B,2026-05-24,2026-05-24,2026-05-24,2026-05-24,1,0,1,0,0,0
+EVT-00422,IMP-2026-061,M2,Pre-arrival documents received,2,Documentation,Importer 09,Air freight,Team B,2026-06-21,2026-06-21,2026-06-21,2026-06-21,1,0,1,0,0,0
+EVT-00017,IMP-2026-003,M3,Documentation review complete,3,Compliance,Importer 04,Sea freight,Team B,2026-02-03,2026-02-03,2026-02-03,2026-02-03,1,0,1,0,0,0
+EVT-00193,IMP-2026-028,M4,Duty and tax assessment,4,Finance,Importer 05,Sea freight,Team B,2026-05-04,2026-05-04,2026-05-04,2026-05-04,1,0,1,0,0,0
+EVT-00411,IMP-2026-059,M5,Customs entry lodged,5,Brokerage,Importer 09,Sea freight,Team A,2026-06-25,2026-06-25,2026-06-24,2026-06-24,1,-1,1,0,0,0
+EVT-00069,IMP-2026-010,M6,Terminal release,6,Operations,Importer 03,Sea freight,Team C,2026-03-07,2026-03-07,2026-03-15,2026-03-15,1,8,0,1,0,0
+EVT-00261,IMP-2026-038,M2,Pre-arrival documents received,2,Documentation,Importer 08,Sea freight,Team B,2026-05-14,2026-05-14,2026-05-14,2026-05-14,1,0,1,0,0,0
+EVT-00022,IMP-2026-004,M1,File opened,1,Operations,Importer 06,Sea freight,Team B,2026-01-29,2026-01-29,2026-01-26,2026-01-26,1,-3,1,0,0,0
+EVT-00144,IMP-2026-021,M4,Duty and tax assessment,4,Finance,Importer 08,Sea freight,Team A,2026-04-07,2026-04-07,2026-04-07,2026-04-07,1,0,1,0,0,0
+EVT-00185,IMP-2026-027,M3,Documentation review complete,3,Compliance,Importer 12,Air freight,Team C,2026-04-28,2026-04-28,2026-04-29,2026-04-29,1,1,0,1,0,0
+EVT-00249,IMP-2026-036,M4,Duty and tax assessment,4,Finance,Importer 01,Air freight,Team A,2026-05-16,2026-05-16,2026-05-17,2026-05-17,1,1,0,1,0,0
+EVT-00213,IMP-2026-031,M3,Documentation review complete,3,Compliance,Importer 11,Air freight,Team B,2026-05-05,2026-05-05,2026-05-04,2026-05-04,1,-1,1,0,0,0
+EVT-00290,IMP-2026-042,M3,Documentation review complete,3,Compliance,Importer 09,Sea freight,Team B,2026-05-21,2026-05-21,2026-05-25,2026-05-25,1,4,0,1,0,0
+EVT-00372,IMP-2026-054,M1,File opened,1,Operations,Importer 01,Sea freight,Team B,2026-06-04,2026-06-04,2026-05-31,2026-05-31,1,-4,1,0,0,0
+EVT-00200,IMP-2026-029,M4,Duty and tax assessment,4,Finance,Importer 02,Sea freight,Team A,2026-05-06,2026-05-06,2026-05-06,2026-05-06,1,0,1,0,0,0
+EVT-00180,IMP-2026-026,M5,Customs entry lodged,5,Brokerage,Importer 07,Sea freight,Team C,2026-05-01,2026-05-01,2026-05-02,2026-05-02,1,1,0,1,0,0
+EVT-00064,IMP-2026-010,M1,File opened,1,Operations,Importer 03,Sea freight,Team C,2026-02-18,2026-02-18,2026-02-20,2026-02-20,1,2,0,1,0,0
+EVT-00392,IMP-2026-056,M7,Container delivered,7,Operations,Importer 02,Air freight,Team A,2026-06-30,2026-06-30,2026-06-29,2026-06-29,1,-1,1,0,0,0
+EVT-00106,IMP-2026-016,M1,File opened,1,Operations,Importer 04,Sea freight,Team C,2026-03-19,2026-03-19,2026-03-16,2026-03-16,1,-3,1,0,0,0
+EVT-00218,IMP-2026-032,M1,File opened,1,Operations,Importer 04,Air freight,Team C,2026-04-30,2026-04-30,2026-04-29,2026-04-29,1,-1,1,0,0,0
+EVT-00063,IMP-2026-009,M7,Container delivered,7,Operations,Importer 12,Sea freight,Team A,2026-03-09,2026-03-09,2026-03-09,2026-03-09,1,0,1,0,0,0
+EVT-00257,IMP-2026-037,M5,Customs entry lodged,5,Brokerage,Importer 01,Air freight,Team B,2026-05-20,2026-05-20,2026-05-28,2026-05-28,1,8,0,1,0,0
+EVT-00215,IMP-2026-031,M5,Customs entry lodged,5,Brokerage,Importer 11,Air freight,Team B,2026-05-11,2026-05-11,2026-05-12,2026-05-12,1,1,0,1,0,0
+EVT-00070,IMP-2026-010,M7,Container delivered,7,Operations,Importer 03,Sea freight,Team C,2026-03-10,2026-03-10,2026-03-16,2026-03-16,1,6,0,1,0,0
+EVT-00191,IMP-2026-028,M2,Pre-arrival documents received,2,Documentation,Importer 05,Sea freight,Team B,2026-04-28,2026-04-28,2026-04-27,2026-04-27,1,-1,1,0,0,0
+EVT-00314,IMP-2026-045,M6,Terminal release,6,Operations,Importer 05,Sea freight,Team B,2026-06-07,2026-06-07,2026-06-05,2026-06-05,1,-2,1,0,0,0
+EVT-00327,IMP-2026-047,M5,Customs entry lodged,5,Brokerage,Importer 09,Sea freight,Team C,2026-06-06,2026-06-06,2026-06-07,2026-06-07,1,1,0,1,0,0
+EVT-00379,IMP-2026-055,M1,File opened,1,Operations,Importer 08,Sea freight,Team B,2026-06-10,2026-06-10,2026-06-10,2026-06-10,1,0,1,0,0,0
+EVT-00366,IMP-2026-053,M2,Pre-arrival documents received,2,Documentation,Importer 05,Sea freight,Team C,2026-06-08,2026-06-08,2026-06-11,2026-06-11,1,3,0,1,0,0
+EVT-00006,IMP-2026-001,M6,Terminal release,6,Operations,Importer 03,Sea freight,Team C,2026-02-01,2026-02-01,2026-01-29,2026-01-29,1,-3,1,0,0,0
+EVT-00226,IMP-2026-033,M2,Pre-arrival documents received,2,Documentation,Importer 07,Sea freight,Team B,2026-05-05,2026-05-05,2026-05-04,2026-05-04,1,-1,1,0,0,0
+EVT-00319,IMP-2026-046,M4,Duty and tax assessment,4,Finance,Importer 08,Sea freight,Team A,2026-06-02,2026-06-02,2026-06-01,2026-06-01,1,-1,1,0,0,0
+EVT-00235,IMP-2026-034,M4,Duty and tax assessment,4,Finance,Importer 08,Sea freight,Team A,2026-05-13,2026-05-13,2026-05-08,2026-05-08,1,-5,1,0,0,0
+EVT-00018,IMP-2026-003,M4,Duty and tax assessment,4,Finance,Importer 04,Sea freight,Team B,2026-02-06,2026-02-06,2026-02-03,2026-02-03,1,-3,1,0,0,0
+EVT-00089,IMP-2026-013,M5,Customs entry lodged,5,Brokerage,Importer 06,Air freight,Team B,2026-03-17,2026-03-17,2026-03-22,2026-03-22,1,5,0,1,0,0
+EVT-00081,IMP-2026-012,M4,Duty and tax assessment,4,Finance,Importer 03,Air freight,Team A,2026-03-10,2026-03-10,2026-03-08,2026-03-08,1,-2,1,0,0,0
+EVT-00182,IMP-2026-026,M7,Container delivered,7,Operations,Importer 07,Sea freight,Team C,2026-05-08,2026-05-08,2026-05-13,2026-05-13,1,5,0,1,0,0
+EVT-00346,IMP-2026-050,M3,Documentation review complete,3,Compliance,Importer 12,Sea freight,Team C,2026-06-02,2026-06-02,2026-06-05,2026-06-05,1,3,0,1,0,0
+EVT-00157,IMP-2026-023,M3,Documentation review complete,3,Compliance,Importer 01,Sea freight,Team C,2026-04-12,2026-04-12,2026-04-14,2026-04-14,1,2,0,1,0,0
+EVT-00336,IMP-2026-048,M7,Container delivered,7,Operations,Importer 04,Sea freight,Team B,2026-06-13,2026-06-13,2026-06-10,2026-06-10,1,-3,1,0,0,0
+EVT-00435,IMP-2026-063,M1,File opened,1,Operations,Importer 03,Sea freight,Team A,2026-06-20,2026-06-20,2026-06-18,2026-06-18,1,-2,1,0,0,0
+EVT-00097,IMP-2026-014,M6,Terminal release,6,Operations,Importer 08,Sea freight,Team C,2026-04-02,2026-04-02,2026-03-30,2026-03-30,1,-3,1,0,0,0
+EVT-00101,IMP-2026-015,M3,Documentation review complete,3,Compliance,Importer 04,Air freight,Team A,2026-03-25,2026-03-25,2026-03-24,2026-03-24,1,-1,1,0,0,0
+EVT-00116,IMP-2026-017,M4,Duty and tax assessment,4,Finance,Importer 03,Sea freight,Team A,2026-04-02,2026-04-02,2026-04-14,2026-04-14,1,12,0,1,0,0
+EVT-00388,IMP-2026-056,M3,Documentation review complete,3,Compliance,Importer 02,Air freight,Team A,2026-06-17,2026-06-17,2026-06-16,2026-06-16,1,-1,1,0,0,0
+EVT-00309,IMP-2026-045,M1,File opened,1,Operations,Importer 05,Sea freight,Team B,2026-05-21,2026-05-21,2026-05-19,2026-05-19,1,-2,1,0,0,0
+EVT-00146,IMP-2026-021,M6,Terminal release,6,Operations,Importer 08,Sea freight,Team A,2026-04-14,2026-04-14,2026-04-13,2026-04-13,1,-1,1,0,0,0
+EVT-00341,IMP-2026-049,M5,Customs entry lodged,5,Brokerage,Importer 02,Sea freight,Team B,2026-06-07,2026-06-07,2026-06-10,2026-06-10,1,3,0,1,0,0
+EVT-00394,IMP-2026-057,M2,Pre-arrival documents received,2,Documentation,Importer 04,Sea freight,Team C,2026-06-15,2026-06-15,2026-06-14,2026-06-14,1,-1,1,0,0,0
+EVT-00054,IMP-2026-008,M5,Customs entry lodged,5,Brokerage,Importer 05,Sea freight,Team C,2026-02-26,2026-02-26,2026-03-08,2026-03-08,1,10,0,1,0,0
+EVT-00109,IMP-2026-016,M4,Duty and tax assessment,4,Finance,Importer 04,Sea freight,Team C,2026-03-29,2026-03-29,2026-04-01,2026-04-01,1,3,0,1,0,0
+EVT-00150,IMP-2026-022,M3,Documentation review complete,3,Compliance,Importer 12,Sea freight,Team B,2026-04-09,2026-04-09,2026-04-15,2026-04-15,1,6,0,1,0,0
+EVT-00406,IMP-2026-058,M7,Container delivered,7,Operations,Importer 05,Air freight,Team C,2026-07-01,2026-07-01,2026-06-29,2026-06-29,1,-2,1,0,0,0
+EVT-00322,IMP-2026-046,M7,Container delivered,7,Operations,Importer 08,Sea freight,Team A,2026-06-12,2026-06-12,2026-06-12,2026-06-12,1,0,1,0,0,0
+EVT-00448,IMP-2026-064,M7,Container delivered,7,Operations,Importer 08,Sea freight,Team C,2026-07-10,2026-07-10,,,0,-10,0,0,0,1
+EVT-00049,IMP-2026-007,M7,Container delivered,7,Operations,Importer 06,Sea freight,Team C,2026-02-28,2026-02-28,2026-03-13,2026-03-13,1,13,0,1,0,0
+EVT-00061,IMP-2026-009,M5,Customs entry lodged,5,Brokerage,Importer 12,Sea freight,Team A,2026-03-02,2026-03-02,2026-03-02,2026-03-02,1,0,1,0,0,0
+EVT-00250,IMP-2026-036,M5,Customs entry lodged,5,Brokerage,Importer 01,Air freight,Team A,2026-05-19,2026-05-19,2026-05-22,2026-05-22,1,3,0,1,0,0
+EVT-00315,IMP-2026-045,M7,Container delivered,7,Operations,Importer 05,Sea freight,Team B,2026-06-10,2026-06-10,2026-06-14,2026-06-14,1,4,0,1,0,0
+EVT-00084,IMP-2026-012,M7,Container delivered,7,Operations,Importer 03,Air freight,Team A,2026-03-20,2026-03-20,2026-03-19,2026-03-19,1,-1,1,0,0,0
+EVT-00216,IMP-2026-031,M6,Terminal release,6,Operations,Importer 11,Air freight,Team B,2026-05-15,2026-05-15,2026-05-12,2026-05-12,1,-3,1,0,0,0
+EVT-00130,IMP-2026-019,M4,Duty and tax assessment,4,Finance,Importer 04,Sea freight,Team A,2026-04-06,2026-04-06,2026-04-07,2026-04-07,1,1,0,1,0,0
+EVT-00114,IMP-2026-017,M2,Pre-arrival documents received,2,Documentation,Importer 03,Sea freight,Team A,2026-03-27,2026-03-27,2026-03-29,2026-03-29,1,2,0,1,0,0
+EVT-00254,IMP-2026-037,M2,Pre-arrival documents received,2,Documentation,Importer 01,Air freight,Team B,2026-05-11,2026-05-11,2026-05-11,2026-05-11,1,0,1,0,0,0
+EVT-00048,IMP-2026-007,M6,Terminal release,6,Operations,Importer 06,Sea freight,Team C,2026-02-25,2026-02-25,2026-03-06,2026-03-06,1,9,0,1,0,0
+EVT-00445,IMP-2026-064,M4,Duty and tax assessment,4,Finance,Importer 08,Sea freight,Team C,2026-06-30,2026-06-30,2026-06-28,2026-06-28,1,-2,1,0,0,0
+EVT-00117,IMP-2026-017,M5,Customs entry lodged,5,Brokerage,Importer 03,Sea freight,Team A,2026-04-05,2026-04-05,2026-04-18,2026-04-18,1,13,0,1,0,0
+EVT-00053,IMP-2026-008,M4,Duty and tax assessment,4,Finance,Importer 05,Sea freight,Team C,2026-02-23,2026-02-23,2026-02-27,2026-02-27,1,4,0,1,0,0
+EVT-00398,IMP-2026-057,M6,Terminal release,6,Operations,Importer 04,Sea freight,Team C,2026-06-28,2026-06-28,,,0,2,0,0,1,0
+EVT-00140,IMP-2026-020,M7,Container delivered,7,Operations,Importer 03,Air freight,Team A,2026-04-16,2026-04-16,2026-04-26,2026-04-26,1,10,0,1,0,0
+EVT-00362,IMP-2026-052,M5,Customs entry lodged,5,Brokerage,Importer 01,Sea freight,Team A,2026-06-16,2026-06-16,2026-06-15,2026-06-15,1,-1,1,0,0,0
+EVT-00280,IMP-2026-040,M7,Container delivered,7,Operations,Importer 12,Sea freight,Team B,2026-05-31,2026-05-31,2026-06-01,2026-06-01,1,1,0,1,0,0
+EVT-00239,IMP-2026-035,M1,File opened,1,Operations,Importer 02,Sea freight,Team C,2026-05-04,2026-05-04,2026-05-10,2026-05-10,1,6,0,1,0,0
+EVT-00024,IMP-2026-004,M3,Documentation review complete,3,Compliance,Importer 06,Sea freight,Team B,2026-02-05,2026-02-05,2026-02-04,2026-02-04,1,-1,1,0,0,0
+EVT-00360,IMP-2026-052,M3,Documentation review complete,3,Compliance,Importer 01,Sea freight,Team A,2026-06-10,2026-06-10,2026-06-09,2026-06-09,1,-1,1,0,0,0
+EVT-00156,IMP-2026-023,M2,Pre-arrival documents received,2,Documentation,Importer 01,Sea freight,Team C,2026-04-09,2026-04-09,2026-04-08,2026-04-08,1,-1,1,0,0,0
+EVT-00008,IMP-2026-002,M1,File opened,1,Operations,Importer 09,Sea freight,Team C,2026-01-18,2026-01-18,2026-01-15,2026-01-15,1,-3,1,0,0,0
+EVT-00195,IMP-2026-028,M6,Terminal release,6,Operations,Importer 05,Sea freight,Team B,2026-05-11,2026-05-11,2026-05-13,2026-05-13,1,2,0,1,0,0
+EVT-00276,IMP-2026-040,M3,Documentation review complete,3,Compliance,Importer 12,Sea freight,Team B,2026-05-18,2026-05-18,2026-05-20,2026-05-20,1,2,0,1,0,0
+EVT-00404,IMP-2026-058,M5,Customs entry lodged,5,Brokerage,Importer 05,Air freight,Team C,2026-06-24,2026-06-24,2026-06-23,2026-06-23,1,-1,1,0,0,0
+EVT-00122,IMP-2026-018,M3,Documentation review complete,3,Compliance,Importer 01,Sea freight,Team B,2026-03-31,2026-03-31,2026-03-26,2026-03-26,1,-5,1,0,0,0
+EVT-00295,IMP-2026-043,M1,File opened,1,Operations,Importer 06,Sea freight,Team B,2026-05-14,2026-05-14,2026-05-12,2026-05-12,1,-2,1,0,0,0
+EVT-00082,IMP-2026-012,M5,Customs entry lodged,5,Brokerage,Importer 03,Air freight,Team A,2026-03-13,2026-03-13,2026-03-16,2026-03-16,1,3,0,1,0,0
+EVT-00211,IMP-2026-031,M1,File opened,1,Operations,Importer 11,Air freight,Team B,2026-04-28,2026-04-28,2026-04-24,2026-04-24,1,-4,1,0,0,0
+EVT-00030,IMP-2026-005,M2,Pre-arrival documents received,2,Documentation,Importer 09,Air freight,Team B,2026-02-06,2026-02-06,2026-02-07,2026-02-07,1,1,0,1,0,0
+EVT-00163,IMP-2026-024,M2,Pre-arrival documents received,2,Documentation,Importer 09,Air freight,Team A,2026-04-17,2026-04-17,2026-04-18,2026-04-18,1,1,0,1,0,0
+EVT-00028,IMP-2026-004,M7,Container delivered,7,Operations,Importer 06,Sea freight,Team B,2026-02-18,2026-02-18,2026-02-27,2026-02-27,1,9,0,1,0,0
+EVT-00368,IMP-2026-053,M4,Duty and tax assessment,4,Finance,Importer 05,Sea freight,Team C,2026-06-14,2026-06-14,2026-06-12,2026-06-12,1,-2,1,0,0,0
+EVT-00134,IMP-2026-020,M1,File opened,1,Operations,Importer 03,Air freight,Team A,2026-03-27,2026-03-27,2026-03-26,2026-03-26,1,-1,1,0,0,0
+EVT-00169,IMP-2026-025,M1,File opened,1,Operations,Importer 05,Air freight,Team B,2026-04-14,2026-04-14,2026-04-12,2026-04-12,1,-2,1,0,0,0
+EVT-00009,IMP-2026-002,M2,Pre-arrival documents received,2,Documentation,Importer 09,Sea freight,Team C,2026-01-22,2026-01-22,2026-01-25,2026-01-25,1,3,0,1,0,0
+EVT-00384,IMP-2026-055,M6,Terminal release,6,Operations,Importer 08,Sea freight,Team B,2026-06-27,2026-06-27,2026-06-25,2026-06-25,1,-2,1,0,0,0
+EVT-00426,IMP-2026-061,M6,Terminal release,6,Operations,Importer 09,Air freight,Team B,2026-07-04,2026-07-04,,,0,-4,0,0,0,1
+EVT-00291,IMP-2026-042,M4,Duty and tax assessment,4,Finance,Importer 09,Sea freight,Team B,2026-05-24,2026-05-24,2026-05-26,2026-05-26,1,2,0,1,0,0
+EVT-00424,IMP-2026-061,M4,Duty and tax assessment,4,Finance,Importer 09,Air freight,Team B,2026-06-27,2026-06-27,2026-06-29,2026-06-29,1,2,0,1,0,0
+EVT-00094,IMP-2026-014,M3,Documentation review complete,3,Compliance,Importer 08,Sea freight,Team C,2026-03-23,2026-03-23,2026-03-23,2026-03-23,1,0,1,0,0,0
+EVT-00046,IMP-2026-007,M4,Duty and tax assessment,4,Finance,Importer 06,Sea freight,Team C,2026-02-18,2026-02-18,2026-02-16,2026-02-16,1,-2,1,0,0,0
+EVT-00253,IMP-2026-037,M1,File opened,1,Operations,Importer 01,Air freight,Team B,2026-05-07,2026-05-07,2026-05-02,2026-05-02,1,-5,1,0,0,0
+EVT-00015,IMP-2026-003,M1,File opened,1,Operations,Importer 04,Sea freight,Team B,2026-01-27,2026-01-27,2026-01-25,2026-01-25,1,-2,1,0,0,0
+EVT-00147,IMP-2026-021,M7,Container delivered,7,Operations,Importer 08,Sea freight,Team A,2026-04-17,2026-04-17,2026-04-17,2026-04-17,1,0,1,0,0,0
+EVT-00393,IMP-2026-057,M1,File opened,1,Operations,Importer 04,Sea freight,Team C,2026-06-11,2026-06-11,2026-06-06,2026-06-06,1,-5,1,0,0,0
+EVT-00085,IMP-2026-013,M1,File opened,1,Operations,Importer 06,Air freight,Team B,2026-03-04,2026-03-04,2026-03-02,2026-03-02,1,-2,1,0,0,0
+EVT-00359,IMP-2026-052,M2,Pre-arrival documents received,2,Documentation,Importer 01,Sea freight,Team A,2026-06-07,2026-06-07,2026-06-02,2026-06-02,1,-5,1,0,0,0
+EVT-00357,IMP-2026-051,M7,Container delivered,7,Operations,Importer 03,Air freight,Team B,2026-06-22,2026-06-22,2026-06-24,2026-06-24,1,2,0,1,0,0
+EVT-00301,IMP-2026-043,M7,Container delivered,7,Operations,Importer 06,Sea freight,Team B,2026-06-03,2026-06-03,2026-06-02,2026-06-02,1,-1,1,0,0,0
+EVT-00133,IMP-2026-019,M7,Container delivered,7,Operations,Importer 04,Sea freight,Team A,2026-04-16,2026-04-16,2026-04-17,2026-04-17,1,1,0,1,0,0
+EVT-00374,IMP-2026-054,M3,Documentation review complete,3,Compliance,Importer 01,Sea freight,Team B,2026-06-11,2026-06-11,2026-06-10,2026-06-10,1,-1,1,0,0,0
